@@ -38,7 +38,7 @@
    LUOGU_DATA=/path/to/luogu-data python3 <代码仓>/_build_site.py
    ```
 
-代码仓提供 `luogu_data.py` 的 `data_root()` 供脚本显式获取数据根；代码仓内也保留了指向本仓库的**相对符号链接**，使历史脚本零改动即可工作（需 sibling 布局）。
+代码仓提供 `luogu_data.py` 的 `data_root()` 供脚本显式获取数据根，所有读数据的脚本（含 `_build_site.py`、`classify_article.py`、`ingest.py`、各 `verify_*` 等）已改用该函数，数据路径统一指向本仓库。代码仓内**不保留**数据副本或符号链接——代码与数据彻底分离，历史脚本经改造后开箱即用（需 sibling 布局或环境变量）。
 
 ## 一眼看懂
 
