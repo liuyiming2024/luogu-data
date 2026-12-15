@@ -40,6 +40,19 @@
 
 代码仓提供 `luogu_data.py` 的 `data_root()` 供脚本显式获取数据根，所有读数据的脚本（含 `_build_site.py`、`classify_article.py`、`ingest.py`、各 `verify_*` 等）已改用该函数，数据路径统一指向本仓库。代码仓内**不保留**数据副本或符号链接——代码与数据彻底分离，历史脚本经改造后开箱即用（需 sibling 布局或环境变量）。
 
+## 自动工作流（数据写入本仓）
+
+2026-12 分库后，所有会写数据的 CI 都迁到**本仓** `.github/workflows/`：用本仓 `GITHUB_TOKEN`（对自身有写权限），代码仓只读检出到 `code/`，并通过 `LUOGU_DATA=$GITHUB_WORKSPACE` 让脚本的数据根指向本仓。git 的 add/commit/push 全部落在本仓，不再污染代码仓。
+
+| 工作流 | 触发 | 作用 |
+|---|---|---|
+| `crawl_tick.yml` | 每 2 小时错峰窗口 | 全量低频爬取 + 来源署名 + 重生成归档站 |
+| `problem_first.yml` | 每日 4 次 | 题面正文优先取回（拿不到不写文件） |
+| `crawl_lowfreq.yml` | 手动 dispatch | 按 8 位编号逐篇取回文章 |
+| `submit_to_luogu.yml` | outbox 变化 / 每 6 小时 | 代提交队列（需 `LUOGU_SUBMIT_CONSENT` 授权，否则只预览） |
+
+代码仓仅保留 `pages.yml`（发布本仓 `site/`）与 `keepalive.yml`（刷新活动时钟）。爬取/提交类 Secrets（`LUOGU_COOKIE` 等）需在本仓 Settings → Secrets 配置后才会真写洛谷；未配置时工作流安全降级为只预览/只落盘。
+
 ## 一眼看懂
 
 - **口径**：甲（已 hack）/ 乙（轻微笔误·主动防抄袭，单列）/ 丙（未 hack）
