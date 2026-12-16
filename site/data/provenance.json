@@ -1,6 +1,6 @@
 {
  "说明": "每条收录内容的原文链接、作者署名（优先取原文页面内嵌 author.name）、归档/取回时间与 sha256 内容完整性签名；无正文副本者以「逐字复现（见批次报告）」为稳定归档基准",
- "生成时间": "2026-11-28 03:22:47",
+ "生成时间": "2026-12-16 07:56:22",
  "条目数": 87,
  "版权声明": "版权归原作者及洛谷所有；本仓库仅作个人学习 / 学术研究的离线归档与校对留痕，不用于商业用途。每篇均保留原文链接与署名；权利人如不希望被收录，可提交 issue 或按《归档与版权声明.md》申请移除，我们会删除对应正文与索引条目。",
  "entries": {
@@ -12,13 +12,13 @@
    "author_source": "原文页面内嵌 data.article.author.name",
    "title": "题解：P1001 A+B Problem",
    "publisher": "洛谷（www.luogu.com）",
-   "fetched_at": "2026-11-25 07:51:04",
-   "content_sha256": "b1bf86e34f7f10829bff64f4781aa08e2eab59775066c4af662a0fa06d811f89",
-   "signature": "4b80bdf119527a08e0c31fb0acf6be9e",
+   "fetched_at": "2026-12-16 07:56:22",
+   "content_sha256": "001bf6976713aea79d48e29a5b0000195683691273c8cb4db68b2029d607f174",
+   "signature": "57a642760d242c4a576eb676bc1bdec5",
    "signature_note": "sha256 内容完整性签名（非加密签名），绑定 编号/原文/内容哈希/归档基准时间",
    "scope": "正文+代码块",
    "source_files": [],
-   "citation": "Liu_Hao_zhen. 《题解：P1001 A+B Problem》. 洛谷, 原文: https://www.luogu.com/article/zaohomhi（本仓库归档于 2026-11-25 07:51:04，内容 sha256: b1bf86e34f7f1082，完整性签名: 4b80bdf119527a08e0c31fb0acf6be9e）. 版权归原作者所有，仅作学术归档引用。",
+   "citation": "Liu_Hao_zhen. 《题解：P1001 A+B Problem》. 洛谷, 原文: https://www.luogu.com/article/zaohomhi（本仓库归档于 2026-12-16 07:56:22，内容 sha256: 001bf6976713aea7，完整性签名: 57a642760d242c4a576eb676bc1bdec5）. 版权归原作者所有，仅作学术归档引用。",
    "rights": "版权归原作者及洛谷所有；本仓库仅作个人学习 / 学术研究的离线归档与校对留痕，不用于商业用途。每篇均保留原文链接与署名；权利人如不希望被收录，可提交 issue 或按《归档与版权声明.md》申请移除，我们会删除对应正文与索引条目。",
    "source_file": "site/data/ingested/zaohomhi.json"
   },
@@ -1560,13 +1560,13 @@
    "author_source": "页面未给出可解析作者字段",
    "title": "— 题解 · zm6gqovk",
    "publisher": "洛谷（www.luogu.com）",
-   "fetched_at": "2026-11-28 03:22:47",
+   "fetched_at": "2026-12-16 07:56:22",
    "content_sha256": "",
    "signature": "",
    "signature_note": "sha256 内容完整性签名（非加密签名），绑定 编号/原文/内容哈希/归档基准时间",
    "scope": "仅索引（正文待补录）",
    "source_files": [],
-   "citation": "见原文页面署名（页面未给出可解析作者字段）. 《— 题解 · zm6gqovk》. 洛谷, 原文: https://www.luogu.com/article/zm6gqovk（本仓库归档于 2026-11-28 03:22:47，内容 sha256: 待补录，完整性签名: 待补录）. 版权归原作者所有，仅作学术归档引用。",
+   "citation": "见原文页面署名（页面未给出可解析作者字段）. 《— 题解 · zm6gqovk》. 洛谷, 原文: https://www.luogu.com/article/zm6gqovk（本仓库归档于 2026-12-16 07:56:22，内容 sha256: 待补录，完整性签名: 待补录）. 版权归原作者所有，仅作学术归档引用。",
    "rights": "版权归原作者及洛谷所有；本仓库仅作个人学习 / 学术研究的离线归档与校对留痕，不用于商业用途。每篇均保留原文链接与署名；权利人如不希望被收录，可提交 issue 或按《归档与版权声明.md》申请移除，我们会删除对应正文与索引条目。",
    "source_file": ""
   }
