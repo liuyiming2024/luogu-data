@@ -28,11 +28,11 @@ on:
   workflow_dispatch:
     inputs:
       kind:
-        description: 'comment / publish / judge / all'
+        description: 'all / comment / publish / publish_article / judge'
         required: true
         default: 'all'
         type: choice
-        options: [all, comment, publish, judge]
+        options: [all, comment, publish, publish_article, judge]
       force_dry_run:
         description: 'true = 本轮强制只预览（调试用）'
         required: true
@@ -116,6 +116,13 @@ jobs:
           if [ "$ALLOW_REAL" != "1" ]; then ARGS="$ARGS --dry-run"; fi
           python3 tools/luogu_submit.py $ARGS
           # 状态文件在本仓根目录（working-directory 是 ./code，故用绝对路径）
+          # 若命中图形验证码挑战，脚本标记「待验证码」并立即停止（不轰炸、不自动破解）；
+          # 验证码需本人在本地用 tools/captcha_panel.html 肉眼识别后走 --apply-captcha 提交。
+          STATE="$GITHUB_WORKSPACE/site/data/outbox/_状态.json"
+          PENDING=$(python3 -c "import json,sys;d=json.load(open(sys.argv[1],encoding='utf-8'));print(sum(1 for x in d.get('结果',[]) if x.get('state')=='待验证码'))" "$STATE")
+          if [ "$PENDING" != "0" ]; then
+            echo "::warning::本轮有 $PENDING 条命中图形验证码，已安全停止；请本地人工识别后再提交"
+          fi
           SENT=$(python3 -c "import json,os;print(json.load(open(os.path.join(os.environ['GITHUB_WORKSPACE'],'site/data/outbox/_状态.json'),encoding='utf-8'))['实际发出'])")
           echo "sent=$SENT" >> "$GITHUB_OUTPUT"
 
