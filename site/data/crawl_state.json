@@ -763,7 +763,7 @@
    "next_ts": 1795739196.1005945
   }
  },
- "problems_cursor": 1415,
+ "problems_cursor": 1426,
  "stats": {
   "requests": 107,
   "articles": 80,
@@ -787,5 +787,5 @@
   "note": "公开归档清洗基线：csrf 已移除、骨架不存档、多语言判定已修",
   "http200_503_removed": 5
  },
- "problem_fetch_note": "auto-range 推进至 P1415（run 2026-12-18T22:23:28+00:00）"
+ "problem_fetch_note": "auto-range 推进至 P1426（run 2026-12-19T05:41:10+00:00）"
 }
