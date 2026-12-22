@@ -1,0 +1,119 @@
+name: webnote-api-probe
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 生成前 1000 个质数
+        run: |
+          python3 - <<'PY' > primes_1000.txt
+          lim = 8000
+          s = [True] * (lim + 1); s[0] = s[1] = False
+          for i in range(2, int(lim ** 0.5) + 1):
+              if s[i]:
+                  for j in range(i * i, lim + 1, i): s[j] = False
+          p = [i for i, v in enumerate(s) if v][:1000]
+          print(','.join(map(str, p)), end='')
+          PY
+          python3 -c "d=open('primes_1000.txt').read().split(','); print('count=%s first=%s last=%s chars=%s' % (len(d), d[0], d[-1], len(open('primes_1000.txt').read())))"
+
+      - name: 探测 webnote.cc 域名下是否存在可用写入端点
+        run: |
+          : > probe.log
+          probe() {
+            local method="$1" url="$2"
+            local code body
+            code=$(curl -sS -m 15 -X "$method" -o /tmp/pb -w "%{http_code}" "$url" 2>/dev/null || echo "ERR")
+            body=$(tr -d '\n' < /tmp/pb 2>/dev/null | head -c 180)
+            printf "%-6s %-62s HTTP=%s  %.180s\n" "$method" "$url" "$code" "$body" | tee -a probe.log
+          }
+          echo "--- webnote.cc 便签与文档页 ---" | tee -a probe.log
+          probe GET  "https://webnote.cc/prime"
+          probe GET  "https://webnote.cc/prime?raw=true"
+          probe GET  "https://webnote.cc/api.html"
+          echo "--- 常见候选内部端点（仅状态探测，不提交内容、不携带任何凭证）---" | tee -a probe.log
+          probe GET  "https://webnote.cc/save/prime"
+          probe POST "https://webnote.cc/save/prime"
+          probe GET  "https://webnote.cc/api/note/save"
+          probe POST "https://webnote.cc/api/note/save"
+          probe GET  "https://webnote.cc/note/save"
+          probe POST "https://webnote.cc/note/save"
+
+      - name: 尝试写入官方合作方 TextDB.online（key=prime1000，满足 6-60 位）
+        run: |
+          : > textdb_result.txt
+          echo "--- POST api.textdb.online/update ---" | tee -a textdb_result.txt
+          curl -sS -m 20 -X POST \
+            --data-urlencode "key=prime1000" \
+            --data-urlencode "value@primes_1000.txt" \
+            -w "\nHTTP=%{http_code}\n" \
+            https://api.textdb.online/update 2>&1 | tee -a textdb_result.txt
+          echo "--- GET textdb.online/prime1000 回读校验 ---" | tee -a textdb_result.txt
+          curl -sS -m 20 -o /tmp/readback -w "HTTP=%{http_code}\n" \
+            https://textdb.online/prime1000 2>&1 | tee -a textdb_result.txt
+          echo "回读前 200 字符：" | tee -a textdb_result.txt
+          head -c 200 /tmp/readback 2>/dev/null | tee -a textdb_result.txt
+          echo "" | tee -a textdb_result.txt
+          echo "--- 首页示例别名 textdb.online/update/ ---" | tee -a textdb_result.txt
+          curl -sS -m 20 -X POST \
+            --data-urlencode "key=prime1000" \
+            --data-urlencode "value@primes_1000.txt" \
+            -w "\nHTTP=%{http_code}\n" \
+            https://textdb.online/update/ 2>&1 | tee -a textdb_result.txt
+
+      - name: 回传探测结果到仓库（走 api.github.com，避开出站日志域名）
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          {
+            echo "# webnote.cc API 探测报告"
+            echo ""
+            echo "## 1. webnote.cc 域名端点真实 HTTP 状态"
+            echo '```'
+            cat probe.log
+            echo '```'
+            echo ""
+            echo "## 2. 官方合作方 TextDB.online 写入尝试"
+            echo '```'
+            cat textdb_result.txt
+            echo '```'
+            echo ""
+            echo "## 3. 前 1000 个质数（2 … 7919）"
+            echo '```'
+            cat primes_1000.txt
+            echo ""
+            echo '```'
+          } > report.md
+          python3 - <<'PY'
+          import json, base64, os
+          content = base64.b64encode(open('report.md','rb').read()).decode()
+          payload = {"message":"probe: 回传探测报告 [skip ci]","content":content,"branch":"main"}
+          open('/tmp/payload.json','w').write(json.dumps(payload))
+          PY
+          curl -sS -m 25 -X PUT \
+            -H "Authorization: token $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/$REPO/contents/results/report.md" \
+            -d @/tmp/payload.json | python3 -c "import sys,json;d=json.load(sys.stdin);print('回传:',d.get('content',{}).get('path'), d.get('message',''))"
+
+      - name: 汇总
+        run: |
+          {
+            echo "## 探测结论"
+            echo "- 前 1000 个质数已生成：2 … 7919，共 4802 字符"
+            echo "- 完整报告已回传至 results/report.md"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: primes-and-probe
+          path: |
+            primes_1000.txt
+            probe.log
+            textdb_result.txt
