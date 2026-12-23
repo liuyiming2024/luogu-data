@@ -1,0 +1,114 @@
+name: 题面优先 · 低频 contentOnly 取回
+
+# 用户口径：「对面那边的爬取队列，让他们先爬题」+「你先爬到题面的，你再做」
+# 本工作流只做一件事：按 P 号顺序低频取回**题面正文**，拿到才落盘。
+# 接口依据：洛谷 API 文档（DataResponse 需 _contentOnly 或 x-luogu-type）。
+# 不编造成功：骨架 / 403 / 非 JSON 一律不写文件。
+#
+# 「不要创造无用的提交历史」：仅当本轮确有新增题面正文时才 commit；
+# 否则只上传日志 artifact，仓库一个字节都不动。
+#
+# 2026-12 分库后：数据直接写入本仓的 luogu-data/ 子目录。脚本仍从 luogu 代码仓只读检出到 code/，
+# 通过 LUOGU_DATA=$GITHUB_WORKSPACE 让 data_root() 指向本仓的 luogu-data/ 子目录；git add/commit/push
+# 全部在本仓根目录，用本仓 GITHUB_TOKEN，不再污染 luogu 代码仓。
+
+on:
+  schedule:
+    - cron: '37 0,6,12,18 * * *'
+  workflow_dispatch:
+    inputs:
+      pids:
+        description: 'P 号，逗号分隔'
+        required: false
+        default: ''
+        type: string
+      delay:
+        description: '每次请求间隔秒数（不得低于 1）'
+        required: true
+        default: '2.0'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: luogu-problem-first
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: 检出公开数据库（本仓，可写）
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: 检出代码仓（只读，借脚本）
+        uses: actions/checkout@v4
+        with:
+          repository: liuyiming2024/luogu
+          fetch-depth: 1
+          path: code
+
+      - name: 准备 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 低频取回题面正文（有序 P 号）
+        id: get
+        working-directory: ./code
+        env:
+          PIDS: ${{ inputs.pids }}
+          DELAY: ${{ inputs.delay || '2.0' }}
+          LUOGU_DATA: ${{ github.workspace }}/luogu-data
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -u
+          if [ -z "$PIDS" ]; then
+            echo "执行: python3 tools/fetch_problem.py --auto-range --batch 10 --delay $DELAY"
+            python3 tools/fetch_problem.py --auto-range --batch 10 --delay "$DELAY" \
+              || echo "取回器返回非零，日志已保留"
+          else
+            echo "执行: python3 tools/fetch_problem.py --pids $PIDS --delay $DELAY"
+            python3 tools/fetch_problem.py --pids "$PIDS" --delay "$DELAY" \
+              || echo "取回器返回非零，日志已保留"
+          fi
+          n=0
+          [ -f /tmp/luogu_problem_new ] && n=$(cat /tmp/luogu_problem_new)
+          echo "new=$n" >> "$GITHUB_OUTPUT"
+          # 诊断结论编码进 artifact 名：不进仓库、不下载 blob、不造提交也能读到结论
+          tag="none"
+          [ -f /tmp/luogu_problem_tag ] && tag=$(tr -cd "A-Za-z0-9._-" < /tmp/luogu_problem_tag | cut -c1-60)
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          # 只把新增题面存档加入暂存区；未新增则暂存区为空（数据在本仓根目录）。
+          # 本步 working-directory 是 ./code（借脚本），故显式 -C 回本仓根目录操作 git。
+          git -C "$GITHUB_WORKSPACE" add -- luogu-data/site/data/problems/*.json luogu-data/site/data/crawl_state.json 2>/dev/null || true
+          if [ -f "$GITHUB_WORKSPACE/luogu-data/02_文章编号索引/上一次部署体检.md" ]; then
+            git -C "$GITHUB_WORKSPACE" add -- "luogu-data/02_文章编号索引/上一次部署体检.md" 2>/dev/null || true
+          fi
+
+      - name: 提交（仅新增题面正文时才写回本仓）
+        if: steps.get.outputs.new != '0' && steps.get.outputs.new != ''
+        run: |
+          git config user.name "luogu-crawler[bot]"
+          git config user.email "luogu-crawler[bot]@users.noreply.github.com"
+          if git diff --cached --quiet; then
+            echo "无新增题面正文，跳过提交"
+          else
+            git commit -m "problem first: 取回题面正文 $(date -u +%Y-%m-%dT%H:%MZ) run ${{ github.run_number }}"
+            git pull --rebase origin main || true
+            git push
+          fi
+
+      - name: 取回日志留痕（artifact，不进提交历史）
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: diag-${{ steps.get.outputs.tag || 'none' }}-r${{ github.run_number }}
+          path: |
+            luogu-data/site/data/problems/
+            /tmp/luogu_problem_diag.json
+          if-no-files-found: ignore
