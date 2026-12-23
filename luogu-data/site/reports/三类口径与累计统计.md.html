@@ -1,0 +1,48 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三类口径与累计统计.md · 离线归档</title><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/local.css"></head>
+<body><header class="top"><a href="../index.html">← 归档首页</a><span class="crumb">00_总览 / 三类口径与累计统计.md</span></header>
+<main class="doc"><h1>三类口径与累计统计</h1>
+<h2>口径（第 4 批定稿，沿用至第 14 批）</h2>
+<ul><li><strong>甲 · 已 hack</strong>：题面内存在确定性测试点使题解代码 WA / RE，且修复要动算法层面</li></ul>
+<p>（移语句、换类型、补分支、重写循环、补初始化）。不考虑评测机波动，不主张 TLE。 第 12 批新增：<strong>题面空间限制下的确定性 RE</strong>，必须有同限制下的正确解对照。</p>
+<ul><li><strong>乙 · 轻微笔误 / 主动防抄袭</strong>（单列）：改一处字符或数字就对，或作者主动删减、</li></ul>
+<p>拆段、声明示意版、<strong>在代码里夹不可见字符防抄袭</strong>。划界用「修复代价」。 第 13 批 <code>88t0yv7r</code>（自述「现增加防抄袭内容」）与第 14 批 <code>88laurj5</code> （<code>j+30</code> → <code>j+32</code>）是两种典型乙形态。</p>
+<ul><li><strong>丙 · 未 hack</strong>：逻辑正确。</li></ul>
+<p>两条硬约束：</p>
+<ol><li><strong>代码只是辅助，不判完整度</strong>——取到片段只补最小外壳（include、main、必要声明、</li></ol>
+<p>读入语句）再编译；缺头文件、页面吞字符、不可见防抄袭字符一律不计缺陷，只验核心逻辑。</p>
+<ol><li><strong>题面内</strong>——违反题面保证的输入（越界坐标、超值域、超长度）一律作废，不计 hack。</li></ol>
+<h2>累计（截至第 17 批）</h2>
+<table class="tb"><thead><tr><th>项</th><th>数</th></tr></thead><tbody><tr><td>逐篇验证题解</td><td><strong>96 篇</strong></td></tr><tr><td>甲 · 已 hack</td><td><strong>13 篇</strong>（第 17 批 <code>yk90rg78</code> 翻案，14→13）</td></tr><tr><td>乙 · 笔误/防抄袭</td><td><strong>11 篇</strong></td></tr><tr><td>丙 · 未 hack</td><td><strong>72 篇</strong>（含翻案下调的 <code>yk90rg78</code>，71→72）</td></tr><tr><td>甲类合法反例</td><td><strong>32 条</strong>（第 17 批撤销 2 条，34→32）</td></tr><tr><td>乙类反例</td><td><strong>≥ 2 条</strong>（P1049 随机化、P1098 <code>88laurj5</code> 常量笔误）</td></tr><tr><td>已登记 8 位 article 编号</td><td><strong>87 个</strong></td></tr><tr><td>其中 <code>是否题解=是</code></td><td><strong>86 个</strong></td></tr><tr><td>其中 <code>是否题解=否</code></td><td><strong>1 个</strong>（<code>zm6gqovk</code> 帮助规范文章）</td></tr><tr><td><code>登记·不计数</code> 剩余</td><td><strong>0</strong>（<code>azdjstpm</code> 第 15 批补验归丙）</td></tr></tbody></table>
+<blockquote>编号数 ≠ 验证篇数：另有无 8 位编号的题解（vis 版、辅助示意版、演示版等）， 见 <code>非题解页与待补录登记.md</code> B 节；非题解编号不计入「逐篇验证」。 索引归类计数为 甲 13 / 乙 7 / 丙 66 / 登记 0 / 非题解 1 = 87， 与逐篇验证累计（甲 13 / 乙 11 / 丙 72）的差额 10 篇来自无 8 位编号的题解与示意版。</blockquote>
+<h2>自查纪律（逐批累加）</h2>
+<ol><li>搜索摘要 ≠ 文章正文，冲突时以逐字取回为准</li><li>片段先回原文逐字复核；补最小外壳<strong>不能改变语义</strong>（第 11 批 P3397 教训）</li><li>编译报错先分清是原文、还是自己补的外壳 / 自己写的独立解</li><li><strong>修复版本身也要复验</strong>（第 12 批 a==0 特判位置教训）</li><li><strong>补外壳时「读入语句」与「依赖读入的初值」必须一起复核顺序</strong>（第 13 批 <code>cin&gt;&gt;n</code> 教训）</li><li>浮点题先对齐标程舍入与 ULP；随机对拍全过不等于没问题，边界点与官方样例单独跑</li><li>数组越界必须实测到具体规模，分清「栈溢出」与「下标越界」两层</li><li>「以为改一处就修好」必须跑修复版复验，再决定甲/乙</li><li><strong>资源类结论必须有同限制下的正确解对照</strong>（第 12 批 RLIMIT_AS 实验）</li><li>行尾空格按题面口径逐行 rstrip 后比较，不把格式差异当 WA</li><li>作者自曝的非正解块、思路回顾块、辅助示意版不拿来 hack</li><li>不登录、不提交、不刷接口；保存站只作编号体系旁证</li><li><strong>8 位 article 编号 ≠ 一定是题解</strong>（第 13 批 <code>zm6gqovk</code>）</li><li><strong>403 先看响应体</strong>：<code>policy_default_denied</code> 是策略网关默认拒绝，</li></ol>
+<p>降频/换 UA/换路径都无用（第 14 批保存站实测）</p>
+<ol><li><strong>SPA 骨架 ≠ 页面不可用</strong>：导航能读到不代表正文/列表能取到，</li></ol>
+<p>逐字取回以「是否含题号与代码块」为准（第 14 批）</p>
+<h2>第 15 批新增纪律</h2>
+<ol><li><strong>对拍必须附变异版敏感性检查</strong>：故意改一处，测试集必须抓到错，</li></ol>
+<p>否则「0 不一致」可能只是空跑（本批 4 个变异版全部被抓到）。</p>
+<ol><li><strong>长任务并行、不串行等待</strong>；后台进程在独立工具调用间可能被回收，</li></ol>
+<p>长期常驻必须放用户自己的机器/服务器，沙盒只做 <code>--dry-run</code> 冒烟。</p>
+<ol><li><strong>UB / 数组越界必须实测到具体优化档</strong>：<code>azdjstpm</code> 的 <code>bok[9]</code> 在</li></ol>
+<p>-O0~-Os 五档地址布局不同但输出都正确 → 归丙（UB 登记），不判甲。</p>
+<ol><li><strong>全量校对分三层</strong>：L0 编目 / L1 代码块与去重留证 / L2 只进待对拍队列；</li></ol>
+<p>全量自动判甲/乙/丙不可行（每题需独立正确解），不越权下结论。</p>
+<ol><li><strong>保存站刷新接口不编造</strong>：可插拔 hook，失败即直爬洛谷；</li></ol>
+<p>403/降级公告即长退避，节奏带抖动与整段休息，不做恒定 2 秒匀速爬。</p>
+<ol><li><strong>公开仓库必须留引用与签名</strong>：每条收录内容都要有原文链接、作者署名、</li></ol>
+<p>取回时间与 sha256 内容完整性签名（<code>tools/provenance.py</code>）， 改公开前扫描工作树与全部 git 历史确认无凭据残留。</p>
+<ol><li><strong>三角分工</strong>：爬取在 Actions（错峰 tick）、对拍在本地（<code>verify_pipeline.py</code>）、</li></ol>
+<p>网页在 Pages（<code>pages.yml</code>）；对拍结果由本地 push 后网页自动同步。</p>
+<ol><li><strong>HTTP 200 ≠ 正文</strong>：洛谷限流/维护时返回 200 + 503 错误页，</li></ol>
+<p>必须按响应体判定（503 特征进 <code>STOP_MARKERS</code>），否则错误页会被当题面归档。</p>
+<ol><li><strong>公开归档取回即清洗匿名页面令牌</strong>；判定不能只认 C++，</li></ol>
+<p>Python / Pascal / 伪代码题解同样是题解。</p>
+<ol><li><strong>基础设施也要类对拍</strong>：<code>tools/verify_infra.py</code> 每个检查点配变异实现，</li></ol>
+<p>变异没被抓到即判空跑；<code>--check</code> 接进 Pages 部署前自检。</p>
+<ol><li><strong>原文级复核能翻案</strong>：<code>yk90rg78</code> 第 2 批判甲，第 17 批从原文 <code>&lt;pre&gt;</code> 逐字重建后</li></ol>
+<p>发现转录版把 <code>f[0][0]=1-ctrl[0][0];</code> 错置到 DP 循环<strong>之后</strong>；原文在 j 循环体内， 2025 组全枚举 0 不一致。甲类 14→13、反例 34→32。<strong>转录位置也是语义</strong>， 凡甲类结论都应回原文核对语句所在层级。</p>
+<ol><li><strong>引用署名优先取原文内嵌 <code>data.article.author.name</code></strong>，不用 <code>&lt;title&gt;</code> 猜；</li></ol>
+<p>86/87 篇已升级为真实作者名 + 原文标题，签名随引用内容轮换一次后稳定。</p></main><footer>纯离线静态页 · 无外部资源 · 无网络请求</footer><script src="../assets/local.js"></script></body></html>

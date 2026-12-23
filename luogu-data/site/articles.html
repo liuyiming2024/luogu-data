@@ -1,0 +1,148 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>题解归档 · 洛谷风格浏览 · 本地轻量版 luogu</title>
+<link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/local.css">
+<style>
+:root{--lg-blue:#1677ff;--lg-green:#52c41a;--lg-red:#f5222d;--lg-orange:#fa8c16;--lg-bg:#fafafa;--lg-line:#e5e6eb;--lg-txt:#1f2329;--lg-mute:#86909c}
+.lg-top{background:linear-gradient(90deg,#1677ff,#0958d9);color:#fff;padding:0}
+.lg-top .wrap{display:flex;align-items:center;gap:22px;min-height:54px;flex-wrap:wrap}
+.lg-top a{color:#fff;text-decoration:none;font-weight:600}
+.lg-brand{font-size:19px;letter-spacing:.5px}
+.lg-nav{display:flex;gap:18px;font-size:14px;opacity:.95}
+.lg-nav a{font-weight:400}
+.lg-nav a.on{font-weight:700;border-bottom:2px solid #fff;padding-bottom:2px}
+.lg-wrap{max-width:1180px;margin:0 auto;padding:18px 16px}
+.lg-panel{background:#fff;border:1px solid var(--lg-line);border-radius:8px;padding:14px 16px;margin-bottom:14px}
+.lg-h{font-size:18px;font-weight:700;margin:0 0 10px}
+.lg-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.lg-tools input,.lg-tools select{font:inherit;border:1px solid var(--lg-line);border-radius:6px;padding:7px 10px;background:#fff;color:var(--lg-txt)}
+.lg-tools input[type=search]{flex:1;min-width:200px}
+.lg-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.lg-tabs button{font:inherit;border:1px solid var(--lg-line);background:#fff;border-radius:6px;padding:5px 13px;cursor:pointer;color:var(--lg-txt)}
+.lg-tabs button.on{background:var(--lg-blue);border-color:var(--lg-blue);color:#fff}
+.lg-sum{color:var(--lg-mute);font-size:13px;margin-top:10px}
+.lg-table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--lg-line);border-radius:8px;overflow:hidden}
+.lg-table th,.lg-table td{padding:9px 12px;border-bottom:1px solid var(--lg-line);text-align:left;font-size:14px}
+.lg-table th{background:var(--lg-bg);color:var(--lg-mute);font-weight:600;white-space:nowrap}
+.lg-table tr:hover td{background:#f5faff}
+.lg-table a{color:var(--lg-blue);text-decoration:none}
+.lg-table a:hover{text-decoration:underline}
+.lg-pid{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--lg-blue);font-weight:600}
+.lg-title{max-width:340px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lg-badge{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;font-weight:600;white-space:nowrap}
+.lg-badge.甲{background:#fff1f0;color:var(--lg-red)}
+.lg-badge.乙{background:#fff7e6;color:var(--lg-orange)}
+.lg-badge.丙{background:#f6ffed;color:var(--lg-green)}
+.lg-badge.非{background:#f2f3f5;color:var(--lg-mute)}
+.lg-tag{display:inline-block;background:#e8f3ff;color:var(--lg-blue);border-radius:4px;padding:0 6px;font-size:12px;margin-left:5px}
+.lg-dp{color:#0958d9;font-size:12px;text-decoration:none;border:1px solid #91caff;border-radius:4px;padding:0 5px}
+.lg-code{color:var(--lg-green);font-size:12px}
+.lg-empty{padding:30px;text-align:center;color:var(--lg-mute)}
+.lg-pager{display:flex;gap:6px;justify-content:center;margin-top:14px}
+.lg-pager button{font:inherit;border:1px solid var(--lg-line);background:#fff;border-radius:6px;padding:5px 12px;cursor:pointer}
+.lg-pager button.on{background:var(--lg-blue);color:#fff;border-color:var(--lg-blue)}
+@media(max-width:720px){.lg-title{max-width:160px}.lg-table th:nth-child(4),.lg-table td:nth-child(4),.lg-table th:nth-child(6),.lg-table td:nth-child(6){display:none}}
+</style></head>
+<body>
+<div class="lg-top"><div class="wrap">
+<a class="lg-brand" href="index.html">洛谷题解归档</a>
+<span class="lg-nav">
+<a href="index.html">归档首页</a>
+<a class="on" href="articles.html">题解列表</a>
+<a href="duipai.html">STD 对拍</a>
+<a href="problems.html">题目 / IDE</a>
+<a href="submit.html">STD 工单</a>
+</span>
+</div></div>
+<div class="lg-wrap">
+<div class="lg-panel">
+<h1 class="lg-h">题解列表 · 全部归档</h1>
+<div class="lg-tools">
+<input id="lg-q" type="search" placeholder="搜题号 / 编号 / 标题 / 作者 / 备注…" autocomplete="off">
+<select id="lg-sort"><option value="pid">按题号</option><option value="batch">按批次</option><option value="author">按作者</option></select>
+<select id="lg-size"><option>20</option><option>50</option><option>100</option></select>
+</div>
+<div class="lg-tabs" id="lg-tabs">
+<button class="on" data-f="all">全部</button>
+<button data-f="甲">甲 · 已 hack</button>
+<button data-f="乙">乙 · 笔误/防抄袭</button>
+<button data-f="丙">丙 · 未 hack</button>
+<button data-f="非题解">非题解</button>
+<button data-f="code">有代码</button>
+<button data-f="dupai">可对拍</button>
+</div>
+<div class="lg-sum" id="lg-sum"></div>
+</div>
+<table class="lg-table"><thead><tr><th>题号</th><th>标题 / 编号</th><th>状态</th><th>作者</th><th>批次</th><th>操作</th></tr></thead><tbody id="lg-body"></tbody></table>
+<div class="lg-pager" id="lg-pager"></div>
+</div>
+<div class="ll-foot wrap">仿洛谷风格的本地归档浏览 · 纯静态、零外网、零登录 · 版权归原作者及洛谷所有 ·
+<a href="reports/归档与版权声明.md.html">归档与版权声明</a></div>
+<script src="assets/articles_list.js"></script>
+<script>
+(function(){
+"use strict";
+var ALL=(window.LL_ARTICLES_LIST||{文章:[]}).文章;
+var $=(s,r)=>(r||document).querySelector(s);
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+var state={f:"all",q:"",sort:"pid",size:20,page:1};
+function pnum(p){var m=/P(\d+)/.exec(p||"");return m?+m[1]:999999;}
+function clsOf(x){var c=x.cls||"";if(c.indexOf("甲")===0)return"甲";if(c.indexOf("乙")===0)return"乙";if(c.indexOf("丙")===0)return"丙";return"非";}
+function filtered(){
+ var q=state.q.trim().toLowerCase();
+ var rows=ALL.filter(function(x){
+   var c=clsOf(x);
+   if(state.f==="code"&&!x.has_code)return false;
+   if(state.f==="dupai"&&!x.dupai)return false;
+   if(["甲","乙","丙","非题解"].indexOf(state.f)>=0){
+     if(state.f==="非题解"){if(c!=="非")return false;}
+     else if(c!==state.f)return false;
+   }
+   if(q){var hay=[x.pid,x.lid,x.title,x.author,x.note,x.batch].join(" ").toLowerCase();if(hay.indexOf(q)<0)return false;}
+   return true;
+ });
+ rows.sort(function(a,b){
+   if(state.sort==="batch")return (a.batch||"").localeCompare(b.batch||"","zh");
+   if(state.sort==="author")return (a.author||"").localeCompare(b.author||"","zh");
+   return pnum(a.pid)-pnum(b.pid)||(a.lid||"").localeCompare(b.lid||"");
+ });
+ return rows;
+}
+function render(){
+ var rows=filtered(),size=state.size,pages=Math.max(1,Math.ceil(rows.length/size));
+ if(state.page>pages)state.page=pages;
+ var slice=rows.slice((state.page-1)*size,state.page*size);
+ $("#lg-sum").textContent="共 "+rows.length+" 篇（已归档全部 8 位编号）· 第 "+state.page+"/"+pages+" 页";
+ var body=$("#lg-body");
+ if(!slice.length){body.innerHTML='<tr><td colspan="6"><div class="lg-empty">没有匹配的文章</div></td></tr>';}
+ else{
+  body.innerHTML=slice.map(function(x){
+   var c=clsOf(x),badge='<span class="lg-badge '+c+'">'+esc(x.cls||"—")+"</span>";
+   var title='<a href="'+(x.page||("#"))+'">'+esc(x.title||x.pid)+"</a>"+
+     '<span class="lg-tag">'+esc(x.lid)+"</span>";
+   var ops='<a href="'+(x.page||"#")+'">详情</a>';
+   if(x.dupai)ops+=' · <a class="lg-dp" href="duipai.html?pid='+esc(x.pid)+'">对拍</a>';
+   return "<tr><td><span class=\"lg-pid\">"+esc(x.pid)+"</span></td>"+
+     '<td class="lg-title">'+title+"</td><td>"+badge+"</td>"+
+     "<td>"+esc(x.author||"—")+"</td><td>"+esc(x.batch||"—")+"</td><td>"+ops+"</td></tr>";
+  }).join("");
+ }
+ var pg=$("#lg-pager");
+ var h="";
+ h+='<button data-p="'+(state.page-1)+'"'+(state.page<=1?" disabled":"")+'>上一页</button>';
+ for(var i=1;i<=pages;i++){if(pages>12&&i>2&&i<pages-1&&Math.abs(i-state.page)>2){if(i===3||i===pages-2)h+="<button disabled>…</button>";continue;}
+   h+='<button data-p="'+i+'"'+(i===state.page?' class="on"':"")+">"+i+"</button>";}
+ h+='<button data-p="'+(state.page+1)+'"'+(state.page>=pages?" disabled":"")+'>下一页</button>';
+ pg.innerHTML=h;
+ pg.querySelectorAll("button[data-p]").forEach(function(b){b.onclick=function(){state.page=+b.dataset.p;render();window.scrollTo(0,0);};});
+}
+$("#lg-q").addEventListener("input",function(){state.q=this.value;state.page=1;render();});
+$("#lg-sort").onchange=function(){state.sort=this.value;state.page=1;render();};
+$("#lg-size").onchange=function(){state.size=+this.value;state.page=1;render();};
+$("#lg-tabs").querySelectorAll("button").forEach(function(b){b.onclick=function(){
+  $("#lg-tabs").querySelectorAll("button").forEach(function(x){x.classList.remove("on");});
+  b.classList.add("on");state.f=b.dataset.f;state.page=1;render();};});
+render();
+})();
+</script>
+<script src="assets/local.js"></script></body></html>

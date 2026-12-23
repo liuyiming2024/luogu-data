@@ -1,0 +1,395 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>洛谷题解离线归档 · 本地保存站</title><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/local.css"></head>
+<body>
+<header class="hero"><div class="wrap">
+<h1>洛谷题解 · 离线归档</h1>
+<p class="sub">像保存站一样本地浏览：点开任意一篇看题解代码、判定结论与反例。<b>纯静态、零外网、零登录、零请求</b>。</p>
+<div class="stats"><div class="stat"><b>87</b><span>已收录文章</span></div><div class="stat"><b>66</b><span>丙·未 hack</span></div><div class="stat"><b>7</b><span>乙·笔误/防抄袭</span></div><div class="stat"><b>13</b><span>甲·已 hack</span></div><div class="stat"><b>1</b><span>非题解·规范文章</span></div></div>
+<div class="ctrls">
+<input id="q" type="search" placeholder="搜编号 / 题号 / 归类 / 备注…" autocomplete="off">
+<div class="filters"><button class="on" data-f="all">全部</button><button data-f="甲">甲 已 hack</button><button data-f="乙">乙 笔误/防抄袭</button><button data-f="丙">丙 未 hack</button><button data-f="待补录">待补录</button></div>
+</div>
+<p class="hint">「枚举」= 对已发现的全部 8 位编号按题号升序、同题按编号字典序有序编目并逐条判定是否题解；<b>不对编号空间或全站做高频遍历</b>。新增编号用 <code>ingest.py</code> 低频补录。</p>
+<p class="hint">📌 <b>引用与署名</b>：每篇均保留<a href="reports/归档与版权声明.md.html">原文链接、作者署名、取回时间与内容完整性签名</a>；版权归原作者及洛谷所有，本库仅作学术归档留痕，权利人可申请移除。</p>
+<p class="hint">⚙️ <b>运行态自己加 / 自己下载</b>：静态站只是壳，GitHub Actions 即现成运行态。
+首次在 Secrets 写一次 <code>LUOGU_SUBMIT_CONSENT</code> 后，评论 / 发文 / 洛谷 IDE 评测 →
+本地待推队列 → <b>自动写回仓库 outbox</b> → Action 自动低频代提交，
+<b>本人不用提交、不用手动跑工作流</b>；凭据走 Secrets，<b>不进仓库</b>。授权由本人自行完成（不代填、不接收 token 明文），
+保存路径见<a href="reports/帮助手册.md.html">帮助手册 5d</a>；未配置 consent 永远只预览。
+<a href="reports/架构可达性测试报告.md.html">架构可达性报告</a> ·
+<a href="reports/帮助手册.md.html">帮助手册 5c</a>。</p>
+<p class="hint">💬 <b>评论持久化 = 直接推洛谷</b>：本地先存离线副本 + 待推队列，由持有个人账号登录态的一端低频推送；<b>静态站不直连洛谷</b>（CORS + HttpOnly/SameSite cookie + CSRF 不可达）。详见<a href="reports/架构可达性测试报告.md.html">架构可达性测试报告</a>。</p>
+<p class="hint">⚙ <b>真编译借洛谷 IDE</b>（联网+已登录、用你自己的账号，新窗口 + 剪贴板）；<b>所有写操作先过后果自担确认门</b>（勾选 + 输入「我自担」）。见<a href="reports/帮助手册.md.html">帮助手册</a>与<a href="reports/隐私声明与数据处理条款.md.html">隐私声明</a>。</p>
+</div></header>
+<main class="wrap"><div id="ll-home"></div><script>window.LL_ARTICLES=[{"lid": "zaohomhi", "problem": "P1001", "page": "articles/zaohomhi.html", "class": "丙·未 hack"}, {"lid": "qsh0tcmu", "problem": "P1002", "page": "articles/qsh0tcmu.html", "class": "丙·未 hack"}, {"lid": "sfifnfaa", "problem": "P1002", "page": "articles/sfifnfaa.html", "class": "甲·已 hack"}, {"lid": "yk90rg78", "problem": "P1002", "page": "articles/yk90rg78.html", "class": "丙·未 hack"}, {"lid": "9jadrxl0", "problem": "P1003", "page": "articles/9jadrxl0.html", "class": "乙·笔误/防抄袭"}, {"lid": "azdjstpm", "problem": "P1008", "page": "articles/azdjstpm.html", "class": "丙·未 hack"}, {"lid": "kckry124", "problem": "P1012", "page": "articles/kckry124.html", "class": "丙·未 hack"}, {"lid": "ngy7hblx", "problem": "P1012", "page": "articles/ngy7hblx.html", "class": "丙·未 hack"}, {"lid": "v6gwt3bu", "problem": "P1014", "page": "articles/v6gwt3bu.html", "class": "丙·未 hack"}, {"lid": "pmio8se0", "problem": "P1018", "page": "articles/pmio8se0.html", "class": "乙·笔误/防抄袭"}, {"lid": "n5d7jq0b", "problem": "P1020", "page": "articles/n5d7jq0b.html", "class": "丙·未 hack"}, {"lid": "a1sc0wom", "problem": "P1028", "page": "articles/a1sc0wom.html", "class": "丙·未 hack"}, {"lid": "m16r8nbd", "problem": "P1042", "page": "articles/m16r8nbd.html", "class": "丙·未 hack"}, {"lid": "g17kwzzm", "problem": "P1044", "page": "articles/g17kwzzm.html", "class": "丙·未 hack"}, {"lid": "rlz2fzsx", "problem": "P1044", "page": "articles/rlz2fzsx.html", "class": "丙·未 hack"}, {"lid": "d8583wuv", "problem": "P1046", "page": "articles/d8583wuv.html", "class": "丙·未 hack"}, {"lid": "f8ckkhfz", "problem": "P1046", "page": "articles/f8ckkhfz.html", "class": "丙·未 hack"}, {"lid": "h4cn628r", "problem": "P1048", "page": "articles/h4cn628r.html", "class": "丙·未 hack"}, {"lid": "v3wxayi3", "problem": "P1049", "page": "articles/v3wxayi3.html", "class": "乙·笔误/防抄袭"}, {"lid": "kfg4ugka", "problem": "P1055", "page": "articles/kfg4ugka.html", "class": "丙·未 hack"}, {"lid": "05bplzw1", "problem": "P1059", "page": "articles/05bplzw1.html", "class": "丙·未 hack"}, {"lid": "6t0wrb4o", "problem": "P1059", "page": "articles/6t0wrb4o.html", "class": "丙·未 hack"}, {"lid": "0hps6y5z", "problem": "P1060", "page": "articles/0hps6y5z.html", "class": "丙·未 hack"}, {"lid": "hu58r34f", "problem": "P1067", "page": "articles/hu58r34f.html", "class": "丙·未 hack"}, {"lid": "rjjud4hi", "problem": "P1075", "page": "articles/rjjud4hi.html", "class": "丙·未 hack"}, {"lid": "3hvn4ibz", "problem": "P1085", "page": "articles/3hvn4ibz.html", "class": "丙·未 hack"}, {"lid": "1ndosdfs", "problem": "P1089", "page": "articles/1ndosdfs.html", "class": "丙·未 hack"}, {"lid": "zcxe384l", "problem": "P1090", "page": "articles/zcxe384l.html", "class": "丙·未 hack"}, {"lid": "tehqdnw3", "problem": "P1093", "page": "articles/tehqdnw3.html", "class": "丙·未 hack"}, {"lid": "88laurj5", "problem": "P1098", "page": "articles/88laurj5.html", "class": "乙·笔误/防抄袭"}, {"lid": "l9bmtvor", "problem": "P1098", "page": "articles/l9bmtvor.html", "class": "甲·已 hack"}, {"lid": "zcy00qo9", "problem": "P1098", "page": "articles/zcy00qo9.html", "class": "甲·已 hack"}, {"lid": "qle49r7h", "problem": "P1100", "page": "articles/qle49r7h.html", "class": "丙·未 hack"}, {"lid": "dxk2a7a8", "problem": "P1102", "page": "articles/dxk2a7a8.html", "class": "甲·已 hack"}, {"lid": "vt4bqm6v", "problem": "P1116", "page": "articles/vt4bqm6v.html", "class": "丙·未 hack"}, {"lid": "aceg4kbr", "problem": "P1150", "page": "articles/aceg4kbr.html", "class": "丙·未 hack"}, {"lid": "h7y41tog", "problem": "P1152", "page": "articles/h7y41tog.html", "class": "甲·已 hack"}, {"lid": "2yru0rav", "problem": "P1164", "page": "articles/2yru0rav.html", "class": "丙·未 hack"}, {"lid": "ipduooli", "problem": "P1164", "page": "articles/ipduooli.html", "class": "丙·未 hack"}, {"lid": "59x93a43", "problem": "P1179", "page": "articles/59x93a43.html", "class": "丙·未 hack"}, {"lid": "arorhglg", "problem": "P1182", "page": "articles/arorhglg.html", "class": "甲·已 hack"}, {"lid": "ictzayja", "problem": "P1200", "page": "articles/ictzayja.html", "class": "丙·未 hack"}, {"lid": "vckbob2z", "problem": "P1200", "page": "articles/vckbob2z.html", "class": "丙·未 hack"}, {"lid": "gw5uvykg", "problem": "P1204", "page": "articles/gw5uvykg.html", "class": "丙·未 hack"}, {"lid": "ove5v8ck", "problem": "P1216", "page": "articles/ove5v8ck.html", "class": "丙·未 hack"}, {"lid": "tneoku44", "problem": "P1216", "page": "articles/tneoku44.html", "class": "丙·未 hack"}, {"lid": "uezud59i", "problem": "P1220", "page": "articles/uezud59i.html", "class": "丙·未 hack"}, {"lid": "88t0yv7r", "problem": "P1307", "page": "articles/88t0yv7r.html", "class": "乙·笔误/防抄袭"}, {"lid": "03xk59dp", "problem": "P1308", "page": "articles/03xk59dp.html", "class": "丙·未 hack"}, {"lid": "0z8yhoc0", "problem": "P1328", "page": "articles/0z8yhoc0.html", "class": "丙·未 hack"}, {"lid": "a8f6uiq9", "problem": "P1328", "page": "articles/a8f6uiq9.html", "class": "丙·未 hack"}, {"lid": "dk5mkxij", "problem": "P1421", "page": "articles/dk5mkxij.html", "class": "甲·已 hack"}, {"lid": "4fj37pww", "problem": "P1423", "page": "articles/4fj37pww.html", "class": "乙·笔误/防抄袭"}, {"lid": "apqvl7bn", "problem": "P1424", "page": "articles/apqvl7bn.html", "class": "丙·未 hack"}, {"lid": "ju6tr560", "problem": "P1424", "page": "articles/ju6tr560.html", "class": "丙·未 hack"}, {"lid": "beuv9jew", "problem": "P1425", "page": "articles/beuv9jew.html", "class": "丙·未 hack"}, {"lid": "nobyk23w", "problem": "P1425", "page": "articles/nobyk23w.html", "class": "丙·未 hack"}, {"lid": "2edysvbn", "problem": "P1428", "page": "articles/2edysvbn.html", "class": "丙·未 hack"}, {"lid": "3aph5o1d", "problem": "P1469", "page": "articles/3aph5o1d.html", "class": "丙·未 hack"}, {"lid": "iv10492z", "problem": "P1469", "page": "articles/iv10492z.html", "class": "甲·已 hack"}, {"lid": "utz61eus", "problem": "P1469", "page": "articles/utz61eus.html", "class": "甲·已 hack"}, {"lid": "nxvqnwg8", "problem": "P1553", "page": "articles/nxvqnwg8.html", "class": "丙·未 hack"}, {"lid": "xmumv7ok", "problem": "P1563", "page": "articles/xmumv7ok.html", "class": "乙·笔误/防抄袭"}, {"lid": "biep97vd", "problem": "P1598", "page": "articles/biep97vd.html", "class": "丙·未 hack"}, {"lid": "lgmnaw1h", "problem": "P1616", "page": "articles/lgmnaw1h.html", "class": "丙·未 hack"}, {"lid": "ehkpairy", "problem": "P1618", "page": "articles/ehkpairy.html", "class": "甲·已 hack"}, {"lid": "j4zpxmp6", "problem": "P1618", "page": "articles/j4zpxmp6.html", "class": "甲·已 hack"}, {"lid": "jm3biw0r", "problem": "P1706", "page": "articles/jm3biw0r.html", "class": "丙·未 hack"}, {"lid": "wiofo14v", "problem": "P1706", "page": "articles/wiofo14v.html", "class": "丙·未 hack"}, {"lid": "z3dolqp8", "problem": "P1739", "page": "articles/z3dolqp8.html", "class": "丙·未 hack"}, {"lid": "dmza5ifn", "problem": "P1803", "page": "articles/dmza5ifn.html", "class": "丙·未 hack"}, {"lid": "h8ic4o0m", "problem": "P1909", "page": "articles/h8ic4o0m.html", "class": "丙·未 hack"}, {"lid": "v5aspqez", "problem": "P1909", "page": "articles/v5aspqez.html", "class": "丙·未 hack"}, {"lid": "xgwn9tfg", "problem": "P1914", "page": "articles/xgwn9tfg.html", "class": "丙·未 hack"}, {"lid": "vgwp3k30", "problem": "P2089", "page": "articles/vgwp3k30.html", "class": "丙·未 hack"}, {"lid": "b7py0ojt", "problem": "P2141", "page": "articles/b7py0ojt.html", "class": "丙·未 hack"}, {"lid": "bv44vwt6", "problem": "P2240", "page": "articles/bv44vwt6.html", "class": "丙·未 hack"}, {"lid": "0dhpwlt6", "problem": "P2615", "page": "articles/0dhpwlt6.html", "class": "丙·未 hack"}, {"lid": "7p4p6gdm", "problem": "P2615", "page": "articles/7p4p6gdm.html", "class": "甲·已 hack"}, {"lid": "79f7f3bn", "problem": "P2669", "page": "articles/79f7f3bn.html", "class": "丙·未 hack"}, {"lid": "smtoxvvs", "problem": "P3397", "page": "articles/smtoxvvs.html", "class": "丙·未 hack"}, {"lid": "l6u32sp7", "problem": "P3959", "page": "articles/l6u32sp7.html", "class": "丙·未 hack"}, {"lid": "up402yw6", "problem": "P4995", "page": "articles/up402yw6.html", "class": "丙·未 hack"}, {"lid": "g8gclrnk", "problem": "P5015", "page": "articles/g8gclrnk.html", "class": "丙·未 hack"}, {"lid": "qajlal91", "problem": "P5015", "page": "articles/qajlal91.html", "class": "丙·未 hack"}, {"lid": "nzmytiez", "problem": "P5638", "page": "articles/nzmytiez.html", "class": "甲·已 hack"}, {"lid": "zm6gqovk", "problem": "—", "page": "articles/zm6gqovk.html", "class": "非题解·规范文章"}];</script><div id="groups"><section class="group"><h2 id="P1001">P1001 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/zaohomhi.html"
+ data-k="p1001 zaohomhi 丙·未 hack 第1批 a+b，未 hack">
+<div class="ct"><span class="lid">zaohomhi</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">A+B，未 hack</div>
+<div class="cb">第1批 · 有代码</div></a></div></section><section class="group"><h2 id="P1002">P1002 <span class="cnt">3 篇</span></h2><div class="grid"><a class="card 丙" href="articles/qsh0tcmu.html"
+ data-k="p1002 qsh0tcmu 丙·未 hack 第4批 未 hack">
+<div class="ct"><span class="lid">qsh0tcmu</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">未 hack</div>
+<div class="cb">第4批 · 有代码</div></a><a class="card 甲" href="articles/sfifnfaa.html"
+ data-k="p1002 sfifnfaa 甲·已 hack 第1批 过河卒 dp[0][0] 被自身覆盖，整表恒零">
+<div class="ct"><span class="lid">sfifnfaa</span><span class="tag">甲·已 hack</span></div>
+<div class="cnote">过河卒 dp[0][0] 被自身覆盖，整表恒零</div>
+<div class="cb">第1批 · 有代码</div></a><a class="card 丙" href="articles/yk90rg78.html"
+ data-k="p1002 yk90rg78 丙·未 hack 第2批→第17批原文复核下调 第17批原文级复核纠正：转录版把 f[0][0]=1-ctrl[0][0] 错置到 dp 循环之后；原文该语句在 j 循环体内，首轮即置起点。p1002 全范围 2025 组枚举 0 不一致，官方样例全对">
+<div class="ct"><span class="lid">yk90rg78</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">第17批原文级复核纠正：转录版把 f[0][0]=1-ctrl[0][0] 错置到 DP 循环之后；原文该语句在 j 循环体内，</div>
+<div class="cb">第2批→第17批原文复核下调 · 有代码</div></a></div></section><section class="group"><h2 id="P1003">P1003 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 乙" href="articles/9jadrxl0.html"
+ data-k="p1003 9jadrxl0 乙·笔误/防抄袭 第7批 im[10020][4] 改一个数字即全对">
+<div class="ct"><span class="lid">9jadrxl0</span><span class="tag">乙·笔误/防抄袭</span></div>
+<div class="cnote">im[10020][4] 改一个数字即全对</div>
+<div class="cb">第7批 · 有代码</div></a></div></section><section class="group"><h2 id="P1008">P1008 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/azdjstpm.html"
+ data-k="p1008 azdjstpm 丙·未 hack 第15批 actions 出口取回正文(http200)；bok[9] 越界写为ub，但 -o0/-o1/-o2/-o3/-os 五档均输出4行正确解，题面内确定性输出正确→归丙(ub登记)，不计缺陷">
+<div class="ct"><span class="lid">azdjstpm</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">Actions 出口取回正文(HTTP200)；bok[9] 越界写为UB，但 -O0/-O1/-O2/-O3/-Os 五档均输</div>
+<div class="cb">第15批 · 有代码</div></a></div></section><section class="group"><h2 id="P1012">P1012 <span class="cnt">2 篇</span></h2><div class="grid"><a class="card 丙" href="articles/kckry124.html"
+ data-k="p1012 kckry124 丙·未 hack 第9批 未 hack">
+<div class="ct"><span class="lid">kckry124</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">未 hack</div>
+<div class="cb">第9批 · 待补录</div></a><a class="card 丙" href="articles/ngy7hblx.html"
+ data-k="p1012 ngy7hblx 丙·未 hack 第15批 cmp=(a+b)&gt;(b+a) 标准解；210组全排列暴力 + 6组插入法参照0不一致；string s[50] 对n≤20足够">
+<div class="ct"><span class="lid">ngy7hblx</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">cmp=(a+b)&gt;(b+a) 标准解；210组全排列暴力 + 6组插入法参照0不一致；string s[50] 对n≤20足够</div>
+<div class="cb">第15批 · 有代码</div></a></div></section><section class="group"><h2 id="P1014">P1014 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/v6gwt3bu.html"
+ data-k="p1014 v6gwt3bu 丙·未 hack 第7批 2500 组含 n=1e7，float 精度自查 0 不一致">
+<div class="ct"><span class="lid">v6gwt3bu</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">2500 组含 N=1e7，float 精度自查 0 不一致</div>
+<div class="cb">第7批 · 有代码</div></a></div></section><section class="group"><h2 id="P1018">P1018 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 乙" href="articles/pmio8se0.html"
+ data-k="p1018 pmio8se0 乙·笔误/防抄袭 第3批 n-xx-1 少算间隔，删 -1 即全对（第4批由甲下调）">
+<div class="ct"><span class="lid">pmio8se0</span><span class="tag">乙·笔误/防抄袭</span></div>
+<div class="cnote">n-xx-1 少算间隔，删 -1 即全对（第4批由甲下调）</div>
+<div class="cb">第3批 · 有代码</div></a></div></section><section class="group"><h2 id="P1020">P1020 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/n5d7jq0b.html"
+ data-k="p1020 n5d7jq0b 丙·未 hack 第5批 未 hack">
+<div class="ct"><span class="lid">n5d7jq0b</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">未 hack</div>
+<div class="cb">第5批 · 有代码</div></a></div></section><section class="group"><h2 id="P1028">P1028 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/a1sc0wom.html"
+ data-k="p1028 a1sc0wom 丙·未 hack 第8批 n=1..1000 全枚举全对">
+<div class="ct"><span class="lid">a1sc0wom</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">n=1..1000 全枚举全对</div>
+<div class="cb">第8批 · 待补录</div></a></div></section><section class="group"><h2 id="P1042">P1042 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/m16r8nbd.html"
+ data-k="p1042 m16r8nbd 丙·未 hack 第11批 62525 字符长输入实测；第12批重复发现">
+<div class="ct"><span class="lid">m16r8nbd</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">62525 字符长输入实测；第12批重复发现</div>
+<div class="cb">第11批 · 有代码</div></a></div></section><section class="group"><h2 id="P1044">P1044 <span class="cnt">2 篇</span></h2><div class="grid"><a class="card 丙" href="articles/g17kwzzm.html"
+ data-k="p1044 g17kwzzm 丙·未 hack 第8批 两块代码 n=1..18 全枚举全对">
+<div class="ct"><span class="lid">g17kwzzm</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">两块代码 n=1..18 全枚举全对</div>
+<div class="cb">第8批 · 待补录</div></a><a class="card 丙" href="articles/rlz2fzsx.html"
+ data-k="p1044 rlz2fzsx 丙·未 hack 第8批 记忆化递归，数组偏小但实测无害">
+<div class="ct"><span class="lid">rlz2fzsx</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">记忆化递归，数组偏小但实测无害</div>
+<div class="cb">第8批 · 待补录</div></a></div></section><section class="group"><h2 id="P1046">P1046 <span class="cnt">2 篇</span></h2><div class="grid"><a class="card 丙" href="articles/d8583wuv.html"
+ data-k="p1046 d8583wuv 丙·未 hack 第12批 height+30&gt;=a[i]，304 组含边界 0 不一致">
+<div class="ct"><span class="lid">d8583wuv</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">height+30&gt;=a[i]，304 组含边界 0 不一致</div>
+<div class="cb">第12批 · 有代码</div></a><a class="card 丙" href="articles/f8ckkhfz.html"
+ data-k="p1046 f8ckkhfz 丙·未 hack 第7批 未 hack">
+<div class="ct"><span class="lid">f8ckkhfz</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">未 hack</div>
+<div class="cb">第7批 · 有代码</div></a></div></section><section class="group"><h2 id="P1048">P1048 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/h4cn628r.html"
+ data-k="p1048 h4cn628r 丙·未 hack 第1批 01背包，33组含 w&gt;t 边界全对">
+<div class="ct"><span class="lid">h4cn628r</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">01背包，33组含 w&gt;T 边界全对</div>
+<div class="cb">第1批 · 有代码</div></a></div></section><section class="group"><h2 id="P1049">P1049 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 乙" href="articles/v3wxayi3.html"
+ data-k="p1049 v3wxayi3 乙·笔误/防抄袭 第5批 作者自述随机放弃最优，反例仅作验证数据">
+<div class="ct"><span class="lid">v3wxayi3</span><span class="tag">乙·笔误/防抄袭</span></div>
+<div class="cnote">作者自述随机放弃最优，反例仅作验证数据</div>
+<div class="cb">第5批 · 有代码</div></a></div></section><section class="group"><h2 id="P1055">P1055 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/kfg4ugka.html"
+ data-k="p1055 kfg4ugka 丙·未 hack 第10批 scanf %1d 写 long long，ub 但实测全对">
+<div class="ct"><span class="lid">kfg4ugka</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">scanf %1d 写 long long，UB 但实测全对</div>
+<div class="cb">第10批 · 待补录</div></a></div></section><section class="group"><h2 id="P1059">P1059 <span class="cnt">2 篇</span></h2><div class="grid"><a class="card 丙" href="articles/05bplzw1.html"
+ data-k="p1059 05bplzw1 丙·未 hack 第6批 sets; 系页面吞字符，补外壳后全对">
+<div class="ct"><span class="lid">05bplzw1</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">sets; 系页面吞字符，补外壳后全对</div>
+<div class="cb">第6批 · 有代码</div></a><a class="card 丙" href="articles/6t0wrb4o.html"
+ data-k="p1059 6t0wrb4o 丙·未 hack 第6批 未 hack">
+<div class="ct"><span class="lid">6t0wrb4o</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">未 hack</div>
+<div class="cb">第6批 · 有代码</div></a></div></section><section class="group"><h2 id="P1060">P1060 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/0hps6y5z.html"
+ data-k="p1060 0hps6y5z 丙·未 hack 第5批 最终代码含复制行，实测全对">
+<div class="ct"><span class="lid">0hps6y5z</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">最终代码含复制行，实测全对</div>
+<div class="cb">第5批 · 有代码</div></a></div></section><section class="group"><h2 id="P1067">P1067 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/hu58r34f.html"
+ data-k="p1067 hu58r34f 丙·未 hack 第8批/第11批 第11批重复验证；两个 #define 宏展示形态">
+<div class="ct"><span class="lid">hu58r34f</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">第11批重复验证；两个 #define 宏展示形态</div>
+<div class="cb">第8批/第11批 · 有代码</div></a></div></section><section class="group"><h2 id="P1075">P1075 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/rjjud4hi.html"
+ data-k="p1075 rjjud4hi 丙·未 hack 第7批 未 hack">
+<div class="ct"><span class="lid">rjjud4hi</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">未 hack</div>
+<div class="cb">第7批 · 有代码</div></a></div></section><section class="group"><h2 id="P1085">P1085 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/3hvn4ibz.html"
+ data-k="p1085 3hvn4ibz 丙·未 hack 第7批 未 hack">
+<div class="ct"><span class="lid">3hvn4ibz</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">未 hack</div>
+<div class="cb">第7批 · 有代码</div></a></div></section><section class="group"><h2 id="P1089">P1089 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/1ndosdfs.html"
+ data-k="p1089 1ndosdfs 丙·未 hack 第6批 mom*=1.2 浮点枚举 0 处不一致">
+<div class="ct"><span class="lid">1ndosdfs</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">mom*=1.2 浮点枚举 0 处不一致</div>
+<div class="cb">第6批 · 有代码</div></a></div></section><section class="group"><h2 id="P1090">P1090 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/zcxe384l.html"
+ data-k="p1090 zcxe384l 丙·未 hack 第3批 逐字版 pop() 缺 [] 属展示缺陷，不计">
+<div class="ct"><span class="lid">zcxe384l</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">逐字版 pop() 缺 [] 属展示缺陷，不计</div>
+<div class="cb">第3批 · 有代码</div></a></div></section><section class="group"><h2 id="P1093">P1093 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/tehqdnw3.html"
+ data-k="p1093 tehqdnw3 丙·未 hack 第6批 未 hack">
+<div class="ct"><span class="lid">tehqdnw3</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">未 hack</div>
+<div class="cb">第6批 · 有代码</div></a></div></section><section class="group"><h2 id="P1098">P1098 <span class="cnt">3 篇</span></h2><div class="grid"><a class="card 乙" href="articles/88laurj5.html"
+ data-k="p1098 88laurj5 乙·笔误/防抄袭 第14批 原第8批「代码取不全」登记条目，本轮逐字取回全文；p1=2 数字顺序展开 j+30 应为 j+32，2 2 1 / 1-5 期望 12233445 实际 10011225；改一个数字后 415 组 0 不一致">
+<div class="ct"><span class="lid">88laurj5</span><span class="tag">乙·笔误/防抄袭</span></div>
+<div class="cnote">原第8批「代码取不全」登记条目，本轮逐字取回全文；p1=2 数字顺序展开 j+30 应为 j+32，2 2 1 / 1-5 期望</div>
+<div class="cb">第14批 · 有代码</div></a><a class="card 甲" href="articles/l9bmtvor.html"
+ data-k="p1098 l9bmtvor 甲·已 hack 第8批 &amp;&amp;p3==1 锁死展开分支 + l==1 双缺陷">
+<div class="ct"><span class="lid">l9bmtvor</span><span class="tag">甲·已 hack</span></div>
+<div class="cnote">&amp;&amp;p3==1 锁死展开分支 + l==1 双缺陷</div>
+<div class="cb">第8批 · 待补录</div></a><a class="card 甲" href="articles/zcy00qo9.html"
+ data-k="p1098 zcy00qo9 甲·已 hack 第8批 p1==2 数字分支缺逆序">
+<div class="ct"><span class="lid">zcy00qo9</span><span class="tag">甲·已 hack</span></div>
+<div class="cnote">p1==2 数字分支缺逆序</div>
+<div class="cb">第8批 · 待补录</div></a></div></section><section class="group"><h2 id="P1100">P1100 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/qle49r7h.html"
+ data-k="p1100 qle49r7h 丙·未 hack 第11批 转 32 位二进制串交换，0/2^32-1 边界全对">
+<div class="ct"><span class="lid">qle49r7h</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">转 32 位二进制串交换，0/2^32-1 边界全对</div>
+<div class="cb">第11批 · 有代码</div></a></div></section><section class="group"><h2 id="P1102">P1102 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 甲" href="articles/dxk2a7a8.html"
+ data-k="p1102 dxk2a7a8 甲·已 hack 第9批 双指针 c==0 不推进 w，越界崩溃">
+<div class="ct"><span class="lid">dxk2a7a8</span><span class="tag">甲·已 hack</span></div>
+<div class="cnote">双指针 c==0 不推进 w，越界崩溃</div>
+<div class="cb">第9批 · 待补录</div></a></div></section><section class="group"><h2 id="P1116">P1116 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/vt4bqm6v.html"
+ data-k="p1116 vt4bqm6v 丙·未 hack 第11批 归并求逆序对">
+<div class="ct"><span class="lid">vt4bqm6v</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">归并求逆序对</div>
+<div class="cb">第11批 · 有代码</div></a></div></section><section class="group"><h2 id="P1150">P1150 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/aceg4kbr.html"
+ data-k="p1150 aceg4kbr 丙·未 hack 第11批 同篇两块（模拟+数论）都验">
+<div class="ct"><span class="lid">aceg4kbr</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">同篇两块（模拟+数论）都验</div>
+<div class="cb">第11批 · 有代码</div></a></div></section><section class="group"><h2 id="P1152">P1152 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 甲" href="articles/h7y41tog.html"
+ data-k="p1152 h7y41tog 甲·已 hack 第10批 爆栈+下标越界+多组漏读三层缺陷">
+<div class="ct"><span class="lid">h7y41tog</span><span class="tag">甲·已 hack</span></div>
+<div class="cnote">爆栈+下标越界+多组漏读三层缺陷</div>
+<div class="cb">第10批 · 待补录</div></a></div></section><section class="group"><h2 id="P1164">P1164 <span class="cnt">2 篇</span></h2><div class="grid"><a class="card 丙" href="articles/2yru0rav.html"
+ data-k="p1164 2yru0rav 丙·未 hack 第5批 三段式 +1 恰好补空集项">
+<div class="ct"><span class="lid">2yru0rav</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">三段式 +1 恰好补空集项</div>
+<div class="cb">第5批 · 有代码</div></a><a class="card 丙" href="articles/ipduooli.html"
+ data-k="p1164 ipduooli 丙·未 hack 第5批 自查：曾漏抄题解原有 dp[i][0]=1 造假 wa">
+<div class="ct"><span class="lid">ipduooli</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">自查：曾漏抄题解原有 dp[i][0]=1 造假 WA</div>
+<div class="cb">第5批 · 有代码</div></a></div></section><section class="group"><h2 id="P1179">P1179 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/59x93a43.html"
+ data-k="p1179 59x93a43 丙·未 hack 第10批 仅验作者标注的 ac 版">
+<div class="ct"><span class="lid">59x93a43</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">仅验作者标注的 AC 版</div>
+<div class="cb">第10批 · 待补录</div></a></div></section><section class="group"><h2 id="P1182">P1182 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 甲" href="articles/arorhglg.html"
+ data-k="p1182 arorhglg 甲·已 hack 第2批 int r 累加 σai 溢出">
+<div class="ct"><span class="lid">arorhglg</span><span class="tag">甲·已 hack</span></div>
+<div class="cnote">int r 累加 ΣAi 溢出</div>
+<div class="cb">第2批 · 有代码</div></a></div></section><section class="group"><h2 id="P1200">P1200 <span class="cnt">2 篇</span></h2><div class="grid"><a class="card 丙" href="articles/ictzayja.html"
+ data-k="p1200 ictzayja 丙·未 hack 第10批 不逐步取模，题面范围内安全">
+<div class="ct"><span class="lid">ictzayja</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">不逐步取模，题面范围内安全</div>
+<div class="cb">第10批 · 待补录</div></a><a class="card 丙" href="articles/vckbob2z.html"
+ data-k="p1200 vckbob2z 丙·未 hack 第10批 pascal 逐步 mod 47">
+<div class="ct"><span class="lid">vckbob2z</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">Pascal 逐步 mod 47</div>
+<div class="cb">第10批 · 待补录</div></a></div></section><section class="group"><h2 id="P1204">P1204 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/gw5uvykg.html"
+ data-k="p1204 gw5uvykg 丙·未 hack 第9批 未 hack">
+<div class="ct"><span class="lid">gw5uvykg</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">未 hack</div>
+<div class="cb">第9批 · 待补录</div></a></div></section><section class="group"><h2 id="P1216">P1216 <span class="cnt">2 篇</span></h2><div class="grid"><a class="card 丙" href="articles/ove5v8ck.html"
+ data-k="p1216 ove5v8ck 丙·未 hack 第2批 两段代码 120+ 组全对">
+<div class="ct"><span class="lid">ove5v8ck</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">两段代码 120+ 组全对</div>
+<div class="cb">第2批 · 有代码</div></a><a class="card 丙" href="articles/tneoku44.html"
+ data-k="p1216 tneoku44 丙·未 hack 第4批 未 hack">
+<div class="ct"><span class="lid">tneoku44</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">未 hack</div>
+<div class="cb">第4批 · 有代码</div></a></div></section><section class="group"><h2 id="P1220">P1220 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/uezud59i.html"
+ data-k="p1220 uezud59i 丙·未 hack 第1批 越界数据作废后归未 hack（第2批重判）">
+<div class="ct"><span class="lid">uezud59i</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">越界数据作废后归未 hack（第2批重判）</div>
+<div class="cb">第1批 · 有代码</div></a></div></section><section class="group"><h2 id="P1307">P1307 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 乙" href="articles/88t0yv7r.html"
+ data-k="p1307 88t0yv7r 乙·笔误/防抄袭 第13批 作者明写「现增加防抄袭内容」；逐字含不可见 tag characters 编译 ce 不计缺陷，剥离后 317 组 0 不一致">
+<div class="ct"><span class="lid">88t0yv7r</span><span class="tag">乙·笔误/防抄袭</span></div>
+<div class="cnote">作者明写「现增加防抄袭内容」；逐字含不可见 tag characters 编译 CE 不计缺陷，剥离后 317 组 0 不一致</div>
+<div class="cb">第13批 · 有代码</div></a></div></section><section class="group"><h2 id="P1308">P1308 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/03xk59dp.html"
+ data-k="p1308 03xk59dp 丙·未 hack 第11批 getchar+getline，含行首/连续空格">
+<div class="ct"><span class="lid">03xk59dp</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">getchar+getline，含行首/连续空格</div>
+<div class="cb">第11批 · 有代码</div></a></div></section><section class="group"><h2 id="P1328">P1328 <span class="cnt">2 篇</span></h2><div class="grid"><a class="card 丙" href="articles/0z8yhoc0.html"
+ data-k="p1328 0z8yhoc0 丙·未 hack 第9批 w[a] 注释写反但代码自洽">
+<div class="ct"><span class="lid">0z8yhoc0</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">w[a] 注释写反但代码自洽</div>
+<div class="cb">第9批 · 待补录</div></a><a class="card 丙" href="articles/a8f6uiq9.html"
+ data-k="p1328 a8f6uiq9 丙·未 hack 第15批 score[5][5] 25格逐格核对胜负表一致；anum/bnum从1起越界回1；402组含2官方样例0不一致；vla属风格不计缺陷">
+<div class="ct"><span class="lid">a8f6uiq9</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">score[5][5] 25格逐格核对胜负表一致；anum/bnum从1起越界回1；402组含2官方样例0不一致；VLA属风格不</div>
+<div class="cb">第15批 · 有代码</div></a></div></section><section class="group"><h2 id="P1421">P1421 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 甲" href="articles/dk5mkxij.html"
+ data-k="p1421 dk5mkxij 甲·已 hack 第7批 double 累减边界，全枚举 2031 组 wa">
+<div class="ct"><span class="lid">dk5mkxij</span><span class="tag">甲·已 hack</span></div>
+<div class="cnote">double 累减边界，全枚举 2031 组 WA</div>
+<div class="cb">第7批 · 有代码</div></a></div></section><section class="group"><h2 id="P1423">P1423 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 乙" href="articles/4fj37pww.html"
+ data-k="p1423 4fj37pww 乙·笔误/防抄袭 第9批 dist&gt;target 漏等于；200 组随机全过，需构造边界点">
+<div class="ct"><span class="lid">4fj37pww</span><span class="tag">乙·笔误/防抄袭</span></div>
+<div class="cnote">dist&gt;target 漏等于；200 组随机全过，需构造边界点</div>
+<div class="cb">第9批 · 待补录</div></a></div></section><section class="group"><h2 id="P1424">P1424 <span class="cnt">2 篇</span></h2><div class="grid"><a class="card 丙" href="articles/apqvl7bn.html"
+ data-k="p1424 apqvl7bn 丙·未 hack 第6批 含 n=1e5 边界">
+<div class="ct"><span class="lid">apqvl7bn</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">含 n=1e5 边界</div>
+<div class="cb">第6批 · 有代码</div></a><a class="card 丙" href="articles/ju6tr560.html"
+ data-k="p1424 ju6tr560 丙·未 hack 第15批 整周1250*temp + 剩余n%7天逐天累加；与逐天模拟独立解312组(含n=10⁶)0不一致；int cnt 上界1.79e8不溢出">
+<div class="ct"><span class="lid">ju6tr560</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">整周1250*temp + 剩余n%7天逐天累加；与逐天模拟独立解312组(含n=10⁶)0不一致；int cnt 上界1.79</div>
+<div class="cb">第15批 · 有代码</div></a></div></section><section class="group"><h2 id="P1425">P1425 <span class="cnt">2 篇</span></h2><div class="grid"><a class="card 丙" href="articles/beuv9jew.html"
+ data-k="p1425 beuv9jew 丙·未 hack 第7批 全转分钟法；注释说反但代码自洽">
+<div class="ct"><span class="lid">beuv9jew</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">全转分钟法；注释说反但代码自洽</div>
+<div class="cb">第7批 · 有代码</div></a><a class="card 丙" href="articles/nobyk23w.html"
+ data-k="p1425 nobyk23w 丙·未 hack 第7批 借位减法；第10批重复登记">
+<div class="ct"><span class="lid">nobyk23w</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">借位减法；第10批重复登记</div>
+<div class="cb">第7批 · 有代码</div></a></div></section><section class="group"><h2 id="P1428">P1428 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/2edysvbn.html"
+ data-k="p1428 2edysvbn 丙·未 hack 第14批 原第9批「只有思路无 ac 代码」登记条目，本轮逐字取回完整代码；o(n²) 数左边比自己小，304 组 0 不一致">
+<div class="ct"><span class="lid">2edysvbn</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">原第9批「只有思路无 AC 代码」登记条目，本轮逐字取回完整代码；O(n²) 数左边比自己小，304 组 0 不一致</div>
+<div class="cb">第14批 · 有代码</div></a></div></section><section class="group"><h2 id="P1469">P1469 <span class="cnt">3 篇</span></h2><div class="grid"><a class="card 丙" href="articles/3aph5o1d.html"
+ data-k="p1469 3aph5o1d 丙·未 hack 第12批 pascal 两块；异或版 61 组全对，快排块为作者非主推铺垫，数组偏小实测未崩">
+<div class="ct"><span class="lid">3aph5o1d</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">Pascal 两块；异或版 61 组全对，快排块为作者非主推铺垫，数组偏小实测未崩</div>
+<div class="cb">第12批 · 有代码</div></a><a class="card 甲" href="articles/iv10492z.html"
+ data-k="p1469 iv10492z 甲·已 hack 第12批 o(n) vector 在题面 8mb 下 sigabrt；静态 o(1) 对照版同限制正常">
+<div class="ct"><span class="lid">iv10492z</span><span class="tag">甲·已 hack</span></div>
+<div class="cnote">O(n) vector 在题面 8Mb 下 SIGABRT；静态 O(1) 对照版同限制正常</div>
+<div class="cb">第12批 · 有代码</div></a><a class="card 甲" href="articles/utz61eus.html"
+ data-k="p1469 utz61eus 甲·已 hack 第12批 桶下标越界+末尾只扫到1e7；3/2 2 10000001 期望 10000001 实际空输出">
+<div class="ct"><span class="lid">utz61eus</span><span class="tag">甲·已 hack</span></div>
+<div class="cnote">桶下标越界+末尾只扫到1e7；3/2 2 10000001 期望 10000001 实际空输出</div>
+<div class="cb">第12批 · 有代码</div></a></div></section><section class="group"><h2 id="P1553">P1553 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/nxvqnwg8.html"
+ data-k="p1553 nxvqnwg8 丙·未 hack 第9批 17 个经典边界全过">
+<div class="ct"><span class="lid">nxvqnwg8</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">17 个经典边界全过</div>
+<div class="cb">第9批 · 待补录</div></a></div></section><section class="group"><h2 id="P1563">P1563 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 乙" href="articles/xmumv7ok.html"
+ data-k="p1563 xmumv7ok 乙·笔误/防抄袭 第6批 x&lt;0 漏 x==0，改一处即全对；作者自述打表">
+<div class="ct"><span class="lid">xmumv7ok</span><span class="tag">乙·笔误/防抄袭</span></div>
+<div class="cnote">x&lt;0 漏 x==0，改一处即全对；作者自述打表</div>
+<div class="cb">第6批 · 有代码</div></a></div></section><section class="group"><h2 id="P1598">P1598 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/biep97vd.html"
+ data-k="p1598 biep97vd 丙·未 hack 第9批 本批唯一 python 3 题解；第12批重复发现">
+<div class="ct"><span class="lid">biep97vd</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">本批唯一 Python 3 题解；第12批重复发现</div>
+<div class="cb">第9批 · 待补录</div></a></div></section><section class="group"><h2 id="P1616">P1616 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/lgmnaw1h.html"
+ data-k="p1616 lgmnaw1h 丙·未 hack 第5批 只取第3块最终码，前两块是思路回顾">
+<div class="ct"><span class="lid">lgmnaw1h</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">只取第3块最终码，前两块是思路回顾</div>
+<div class="cb">第5批 · 有代码</div></a></div></section><section class="group"><h2 id="P1618">P1618 <span class="cnt">2 篇</span></h2><div class="grid"><a class="card 甲" href="articles/ehkpairy.html"
+ data-k="p1618 ehkpairy 甲·已 hack 第12批 a=0 时 100%a 除零，12 组 sigfpe；补 a==0 分支后 1401 组 0 不一致">
+<div class="ct"><span class="lid">ehkpairy</span><span class="tag">甲·已 hack</span></div>
+<div class="cnote">A=0 时 100%a 除零，12 组 SIGFPE；补 a==0 分支后 1401 组 0 不一致</div>
+<div class="cb">第12批 · 有代码</div></a><a class="card 甲" href="articles/j4zpxmp6.html"
+ data-k="p1618 j4zpxmp6 甲·已 hack 第12批 num1%a 整除门槛漏非最简比例解，10 组 wa；重写核心后 1401 组 0 不一致">
+<div class="ct"><span class="lid">j4zpxmp6</span><span class="tag">甲·已 hack</span></div>
+<div class="cnote">num1%a 整除门槛漏非最简比例解，10 组 WA；重写核心后 1401 组 0 不一致</div>
+<div class="cb">第12批 · 有代码</div></a></div></section><section class="group"><h2 id="P1706">P1706 <span class="cnt">2 篇</span></h2><div class="grid"><a class="card 丙" href="articles/jm3biw0r.html"
+ data-k="p1706 jm3biw0r 丙·未 hack 第11批 stl next_permutation，n=1..6,9 全量一致">
+<div class="ct"><span class="lid">jm3biw0r</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">STL next_permutation，n=1..6,9 全量一致</div>
+<div class="cb">第11批 · 有代码</div></a><a class="card 丙" href="articles/wiofo14v.html"
+ data-k="p1706 wiofo14v 丙·未 hack 第11批 dfs 回溯 + setw(5)">
+<div class="ct"><span class="lid">wiofo14v</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">DFS 回溯 + setw(5)</div>
+<div class="cb">第11批 · 有代码</div></a></div></section><section class="group"><h2 id="P1739">P1739 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/z3dolqp8.html"
+ data-k="p1739 z3dolqp8 丙·未 hack 第11批 count++/-- + 提前 break">
+<div class="ct"><span class="lid">z3dolqp8</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">count++/-- + 提前 break</div>
+<div class="cb">第11批 · 有代码</div></a></div></section><section class="group"><h2 id="P1803">P1803 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/dmza5ifn.html"
+ data-k="p1803 dmza5ifn 丙·未 hack 第3批 文字与代码不一致但实测全对">
+<div class="ct"><span class="lid">dmza5ifn</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">文字与代码不一致但实测全对</div>
+<div class="cb">第3批 · 有代码</div></a></div></section><section class="group"><h2 id="P1909">P1909 <span class="cnt">2 篇</span></h2><div class="grid"><a class="card 丙" href="articles/h8ic4o0m.html"
+ data-k="p1909 h8ic4o0m 丙·未 hack 第6批 搜索摘要与正文冲突，以逐字正文为准">
+<div class="ct"><span class="lid">h8ic4o0m</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">搜索摘要与正文冲突，以逐字正文为准</div>
+<div class="cb">第6批 · 有代码</div></a><a class="card 丙" href="articles/v5aspqez.html"
+ data-k="p1909 v5aspqez 丙·未 hack 第15批 ans=int_max + b*((n+a-1)/a)；506组含3官方样例与10000上界0不一致；标题『为什么不能提交呢』是发表坎坷非代码缺陷">
+<div class="ct"><span class="lid">v5aspqez</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">ans=INT_MAX + b*((n+a-1)/a)；506组含3官方样例与10000上界0不一致；标题『为什么不能提交呢』是</div>
+<div class="cb">第15批 · 有代码</div></a></div></section><section class="group"><h2 id="P1914">P1914 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/xgwn9tfg.html"
+ data-k="p1914 xgwn9tfg 丙·未 hack 第12批 n=1..26×5 类串 130 组 0 不一致；页面吞 { 补最小外壳不计缺陷">
+<div class="ct"><span class="lid">xgwn9tfg</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">n=1..26×5 类串 130 组 0 不一致；页面吞 { 补最小外壳不计缺陷</div>
+<div class="cb">第12批 · 有代码</div></a></div></section><section class="group"><h2 id="P2089">P2089 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/vgwp3k30.html"
+ data-k="p2089 vgwp3k30 丙·未 hack 第11批 10 层枚举，峰值方案数 8953">
+<div class="ct"><span class="lid">vgwp3k30</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">10 层枚举，峰值方案数 8953</div>
+<div class="cb">第11批 · 有代码</div></a></div></section><section class="group"><h2 id="P2141">P2141 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/b7py0ojt.html"
+ data-k="p2141 b7py0ojt 丙·未 hack 第6批 未 hack">
+<div class="ct"><span class="lid">b7py0ojt</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">未 hack</div>
+<div class="cb">第6批 · 有代码</div></a></div></section><section class="group"><h2 id="P2240">P2240 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/bv44vwt6.html"
+ data-k="p2240 bv44vwt6 丙·未 hack 第5批 浮点舍入自查：printf 为银行家舍入">
+<div class="ct"><span class="lid">bv44vwt6</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">浮点舍入自查：printf 为银行家舍入</div>
+<div class="cb">第5批 · 有代码</div></a></div></section><section class="group"><h2 id="P2615">P2615 <span class="cnt">2 篇</span></h2><div class="grid"><a class="card 丙" href="articles/0dhpwlt6.html"
+ data-k="p2615 0dhpwlt6 丙·未 hack 第13批 页面仅思路片段，按题解文字补最小外壳后 n=1..39 全奇数 0 不一致（同第1批 p1220 例）">
+<div class="ct"><span class="lid">0dhpwlt6</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">页面仅思路片段，按题解文字补最小外壳后 n=1..39 全奇数 0 不一致（同第1批 P1220 例）</div>
+<div class="cb">第13批 · 有代码</div></a><a class="card 甲" href="articles/7p4p6gdm.html"
+ data-k="p2615 7p4p6gdm 甲·已 hack 第13批 memset 误标「初始化x,y」，x/y 未赋值；n=1 期望 1 实际 0，官方样例 n=3 即挂；补 x=1;y=n/2+1 后 20 组全对">
+<div class="ct"><span class="lid">7p4p6gdm</span><span class="tag">甲·已 hack</span></div>
+<div class="cnote">memset 误标「初始化x,y」，x/y 未赋值；n=1 期望 1 实际 0，官方样例 n=3 即挂；补 x=1;y=n/2+</div>
+<div class="cb">第13批 · 有代码</div></a></div></section><section class="group"><h2 id="P2669">P2669 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/79f7f3bn.html"
+ data-k="p2669 79f7f3bn 丙·未 hack 第13批 数学分组法 d=k-sum+t+1；k=1..10000 全枚举 0 不一致，10000→942820">
+<div class="ct"><span class="lid">79f7f3bn</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">数学分组法 d=k-sum+t+1；k=1..10000 全枚举 0 不一致，10000→942820</div>
+<div class="cb">第13批 · 有代码</div></a></div></section><section class="group"><h2 id="P3397">P3397 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/smtoxvvs.html"
+ data-k="p3397 smtoxvvs 丙·未 hack 第11批 原文无 using 行；自查外壳引入 map 歧义">
+<div class="ct"><span class="lid">smtoxvvs</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">原文无 using 行；自查外壳引入 map 歧义</div>
+<div class="cb">第11批 · 有代码</div></a></div></section><section class="group"><h2 id="P3959">P3959 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/l6u32sp7.html"
+ data-k="p3959 l6u32sp7 丙·未 hack 第1批 prüfer 全枚举未找到更优解（第2批重判）">
+<div class="ct"><span class="lid">l6u32sp7</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">Prüfer 全枚举未找到更优解（第2批重判）</div>
+<div class="cb">第1批 · 有代码</div></a></div></section><section class="group"><h2 id="P4995">P4995 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 丙" href="articles/up402yw6.html"
+ data-k="p4995 up402yw6 丙·未 hack 第4批 状压 dp 独立解 120 组全对">
+<div class="ct"><span class="lid">up402yw6</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">状压 DP 独立解 120 组全对</div>
+<div class="cb">第4批 · 有代码</div></a></div></section><section class="group"><h2 id="P5015">P5015 <span class="cnt">2 篇</span></h2><div class="grid"><a class="card 丙" href="articles/g8gclrnk.html"
+ data-k="p5015 g8gclrnk 丙·未 hack 第14批 getline + for(char c:s) 判 c!=&#x27; &#x27;&amp;&amp;c!=&#x27;\n&#x27;；307 组含空串/全空格 0 不一致（同题 qajlal91 对照）">
+<div class="ct"><span class="lid">g8gclrnk</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">getline + for(char c:s) 判 c!=&#x27; &#x27;&amp;&amp;c!=&#x27;\n&#x27;；307 组含空串/全空格 0 不一致（同题 </div>
+<div class="cb">第14批 · 有代码</div></a><a class="card 丙" href="articles/qajlal91.html"
+ data-k="p5015 qajlal91 丙·未 hack 第12批 getline 逐字符判空格，307 组含空串/全空格/连续空格 0 不一致">
+<div class="ct"><span class="lid">qajlal91</span><span class="tag">丙·未 hack</span></div>
+<div class="cnote">getline 逐字符判空格，307 组含空串/全空格/连续空格 0 不一致</div>
+<div class="cb">第12批 · 有代码</div></a></div></section><section class="group"><h2 id="P5638">P5638 <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 甲" href="articles/nzmytiez.html"
+ data-k="p5638 nzmytiez 甲·已 hack 第3批 k&gt;=n 时窗口循环不进，输出总长度">
+<div class="ct"><span class="lid">nzmytiez</span><span class="tag">甲·已 hack</span></div>
+<div class="cnote">k&gt;=n 时窗口循环不进，输出总长度</div>
+<div class="cb">第3批 · 有代码</div></a></div></section><section class="group"><h2 id="—">— <span class="cnt">1 篇</span></h2><div class="grid"><a class="card 非题解" href="articles/zm6gqovk.html"
+ data-k="— zm6gqovk 非题解·规范文章 第13批 《如何正确的写一篇优秀题解？》；正文含「不应在代码中加入防抄袭内容」；首个 是否题解=否 样本">
+<div class="ct"><span class="lid">zm6gqovk</span><span class="tag">非题解·规范文章</span></div>
+<div class="cnote">《如何正确的写一篇优秀题解？》；正文含「不应在代码中加入防抄袭内容」；首个 是否题解=否 样本</div>
+<div class="cb">第13批 · 待补录</div></a></div></section></div>
+<p id="none" class="empty" hidden>没有匹配的文章。</p>
+<h2>归档资料</h2><ul class="links"><li><a href="pack.html">小号发布包（138 题 · 洛谷官方难度从难到易 · 部分分递进）</a></li><li><a href="reports/API契约.md.html">API契约（只认 token 不认人）</a></li><li><a href="problems.html">题目 / IDE / 本地评测</a></li><li><a href="submit.html">std 投稿</a></li><li><a href="self.html">本地操作面板</a></li>
+<li><a href="articles.html"><b>题解列表 · 仿洛谷风格浏览全部 87 篇</b></a></li>
+<li><a href="duipai.html"><b>STD 对拍 · 浏览器内真跑 C++ / JS</b></a></li>
+<li><a href="reports/洛谷题解逐篇hack清单_第10批.md.html">洛谷题解逐篇hack清单_第10批.md</a></li><li><a href="reports/洛谷题解逐篇hack清单_第11批.md.html">洛谷题解逐篇hack清单_第11批.md</a></li><li><a href="reports/洛谷题解逐篇hack清单_第12批.md.html">洛谷题解逐篇hack清单_第12批.md</a></li><li><a href="reports/洛谷题解逐篇hack清单_第13批.md.html">洛谷题解逐篇hack清单_第13批.md</a></li><li><a href="reports/洛谷题解逐篇hack清单_第14批.md.html">洛谷题解逐篇hack清单_第14批.md</a></li><li><a href="reports/洛谷题解逐篇hack清单_第15批.md.html">洛谷题解逐篇hack清单_第15批.md</a></li><li><a href="reports/洛谷题解逐篇hack清单_第17批.md.html">洛谷题解逐篇hack清单_第17批.md</a></li><li><a href="reports/洛谷题解逐篇hack清单_第1批.md.html">洛谷题解逐篇hack清单_第1批.md</a></li><li><a href="reports/洛谷题解逐篇hack清单_第2批_严格口径.md.html">洛谷题解逐篇hack清单_第2批_严格口径.md</a></li><li><a href="reports/洛谷题解逐篇hack清单_第3批.md.html">洛谷题解逐篇hack清单_第3批.md</a></li><li><a href="reports/洛谷题解逐篇hack清单_第4批_三类口径.md.html">洛谷题解逐篇hack清单_第4批_三类口径.md</a></li><li><a href="reports/洛谷题解逐篇hack清单_第5批.md.html">洛谷题解逐篇hack清单_第5批.md</a></li><li><a href="reports/洛谷题解逐篇hack清单_第6批.md.html">洛谷题解逐篇hack清单_第6批.md</a></li><li><a href="reports/洛谷题解逐篇hack清单_第7批.md.html">洛谷题解逐篇hack清单_第7批.md</a></li><li><a href="reports/洛谷题解逐篇hack清单_第8批.md.html">洛谷题解逐篇hack清单_第8批.md</a></li><li><a href="reports/洛谷题解逐篇hack清单_第9批.md.html">洛谷题解逐篇hack清单_第9批.md</a></li><li><a href="reports/std工单与迁入流程.md.html">std工单与迁入流程.md</a></li><li><a href="reports/三类口径与累计统计.md.html">三类口径与累计统计.md</a></li><li><a href="reports/全量任务完成清单.md.html">全量任务完成清单.md</a></li><li><a href="reports/图片按需抓取与优先级淘汰.md.html">图片按需抓取与优先级淘汰.md</a></li><li><a href="reports/多语言编译与内置下载.md.html">多语言编译与内置下载.md</a></li><li><a href="reports/帮助手册.md.html">帮助手册.md</a></li><li><a href="reports/归档与版权声明.md.html">归档与版权声明.md</a></li><li><a href="reports/数据库令牌接入方案.md.html">数据库令牌接入方案.md</a></li><li><a href="reports/最终要求_口径锁定.md.html">最终要求_口径锁定.md</a></li><li><a href="reports/本人操作与token约定.md.html">本人操作与token约定.md</a></li><li><a href="reports/架构可达性测试报告.md.html">架构可达性测试报告.md</a></li><li><a href="reports/甲类合法反例_23条.md.html">甲类合法反例_23条.md</a></li><li><a href="reports/隐私声明与数据处理条款.md.html">隐私声明与数据处理条款.md</a></li><li><a href="reports/爬取进度.md.html">爬取进度.md</a></li><li><a href="reports/基础设施审查与验证报告.md.html">基础设施审查与验证报告.md</a></li><li><a href="reports/全量爬取与校对说明.md.html">全量爬取与校对说明.md</a></li>
+<li><a href="data/articles.json">机读索引 articles.json</a></li>
+<li><a href="data/articles.csv">机读索引 articles.csv</a></li>
+<li><a href="data/provenance.json">来源署名与完整性签名 provenance.json</a></li>
+<li><a href="reports/归档与版权声明.md.html">归档与版权声明（原文引用 / 移除入口）</a></li>
+<li><a href="reports/爬取进度.md.html">爬取进度</a></li>
+</ul>
+<h2>关于「所有文章」</h2>
+<p>本离线站当前收录 <b>87</b> 篇——即项目开始以来<b>已发现并登记的全部</b>题解文章（含正文/代码待补录的条目，一篇不漏）。
+洛谷全站题解约 16 万篇；全量镜像需要归档数据源或极长时间的低频逐篇取回。
+保存站实测（第 14 批）：直连全 403、文章/列表/搜索页均为 SPA 骨架、首页挂着
+「AI 自动化程序不断请求保存 API，导致队列堵塞」降级公告，详见
+`02_文章编号索引/保存站可用性记录.md`。配套 `site/lowfreq_fetch.py` 与
+`tools/crawl_daemon.py`（默认 2 秒/次 + 抖动、跑 50 分钟歇 10 分钟、降级即停），
+可在能访问保存站的网络里低频补录；全量长期跑见《全量爬取与校对说明.md》。
+架构已按全量设计：<code>data/articles.json</code> 是有序主表，<code>ingest.py</code> 可持续灌入新文章并重生成页面，不需要改结构。</p>
+</main><footer><div class="wrap">纯离线静态页 · 无 CDN · 无外部资源 · 不发起任何网络请求 · 仓库内无账号与凭据<br>版权归原作者及洛谷所有；本库仅作个人学习 / 学术研究的离线归档与校对留痕，不用于商业用途。每篇保留原文链接与作者署名； … <a href="reports/归档与版权声明.md.html">《归档与版权声明》</a></div></footer>
+<script src="assets/app.js"></script><script src="assets/local.js"></script></body></html>

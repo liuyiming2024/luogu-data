@@ -1,0 +1,12 @@
+[
+ {
+  "id": "example-0001",
+  "kind": "comment",
+  "lid": "sfifnfaa",
+  "text": "（示例：这是一条待推评论，confirmed=false 时脚本永不提交）",
+  "confirmed": false,
+  "state": "本地已存 · 待推",
+  "created_at": "2026-11-27T00:00:00Z",
+  "note": "把 confirmed 改为 true；本人完成一次性 consent 授权后，push/定时自动代提交；未授权只预览"
+ }
+]

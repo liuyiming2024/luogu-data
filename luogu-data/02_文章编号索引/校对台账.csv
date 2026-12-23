@@ -1,0 +1,110 @@
+﻿编号,类型,判定,来源,L0,L1_代码块数,L1_去重,L1_编译预检,sha256,证据,L2,时间
+azdjstpm,article,题解,https://www.luogu.com/article/azdjstpm,通过,1,唯一,通过(-O0~-Os 五档),8f3c,site/data/ingested/azdjstpm.json,第15批已补验归丙(UB登记),2026-11-24
+P1000,problem,未知(503错误页),https://www.luogu.com/problem/P1000,已复核·错误页不存档,0,唯一,未启用,25505e2dd80814f8,（HTTP 200 但为 503 错误页，已清理未存档）,不适用,2026-11-25 03:03:42
+P1001,problem,未知(503错误页),https://www.luogu.com/problem/P1001,已复核·错误页不存档,0,唯一,未启用,fecf52f438bca13d,（HTTP 200 但为 503 错误页，已清理未存档）,不适用,2026-11-25 03:03:46
+P1002,problem,未知(503错误页),https://www.luogu.com/problem/P1002,已复核·错误页不存档,0,唯一,未启用,ec1ea3d25693ed23,（HTTP 200 但为 503 错误页，已清理未存档）,不适用,2026-11-25 03:03:49
+P1003,problem,未知(503错误页),https://www.luogu.com/problem/P1003,已复核·错误页不存档,0,唯一,未启用,12cc7018b44f07b5,（HTTP 200 但为 503 错误页，已清理未存档）,不适用,2026-11-25 03:03:52
+P1004,problem,未知(503错误页),https://www.luogu.com/problem/P1004,已复核·错误页不存档,0,唯一,未启用,5243c06b72516719,（HTTP 200 但为 503 错误页，已清理未存档）,不适用,2026-11-25 03:03:55
+zaohomhi,article,题解,https://www.luogu.com/article/zaohomhi,通过,3,唯一,未启用,a66e223c51d88e21,site/data/ingested/zaohomhi.json,已进入待对拍队列,2026-11-25 07:51:04
+qsh0tcmu,article,题解,https://www.luogu.com/article/qsh0tcmu,通过,0,唯一,未启用,cbd6503c74bb957b,site/data/ingested/qsh0tcmu.json,不适用,2026-11-25 07:51:07
+sfifnfaa,article,题解,https://www.luogu.com/article/sfifnfaa,通过,1,唯一,未启用,d617433edb552ee4,site/data/ingested/sfifnfaa.json,已进入待对拍队列,2026-11-25 07:51:11
+yk90rg78,article,题解,https://www.luogu.com/article/yk90rg78,通过,1,唯一,未启用,1f1d1f7a85a5a1bc,site/data/ingested/yk90rg78.json,已进入待对拍队列,2026-11-25 07:51:14
+9jadrxl0,article,题解,https://www.luogu.com/article/9jadrxl0,通过,1,唯一,未启用,c2460a72dabce726,site/data/ingested/9jadrxl0.json,已进入待对拍队列,2026-11-25 07:51:17
+kckry124,article,题解,https://www.luogu.com/article/kckry124,通过,1,唯一,未启用,f1260eb61d8b38f5,site/data/ingested/kckry124.json,已进入待对拍队列,2026-11-25 07:51:20
+ngy7hblx,article,题解,https://www.luogu.com/article/ngy7hblx,通过,1,唯一,未启用,e65f114583c415ba,site/data/ingested/ngy7hblx.json,已进入待对拍队列,2026-11-25 07:51:24
+v6gwt3bu,article,题解,https://www.luogu.com/article/v6gwt3bu,通过,1,唯一,未启用,677803ecce52664b,site/data/ingested/v6gwt3bu.json,已进入待对拍队列,2026-11-25 07:51:26
+pmio8se0,article,题解,https://www.luogu.com/article/pmio8se0,通过,1,唯一,未启用,78f2af6c40abe006,site/data/ingested/pmio8se0.json,已进入待对拍队列,2026-11-25 07:51:28
+n5d7jq0b,article,题解,https://www.luogu.com/article/n5d7jq0b,通过,1,唯一,未启用,2756738306b9854e,site/data/ingested/n5d7jq0b.json,已进入待对拍队列,2026-11-25 07:51:31
+a1sc0wom,article,题解,https://www.luogu.com/article/a1sc0wom,通过,2,唯一,未启用,d3e931b7a5d5f0f2,site/data/ingested/a1sc0wom.json,已进入待对拍队列,2026-11-25 07:51:34
+m16r8nbd,article,题解,https://www.luogu.com/article/m16r8nbd,通过,1,唯一,未启用,60e0e275fa675c24,site/data/ingested/m16r8nbd.json,已进入待对拍队列,2026-11-25 07:51:37
+g17kwzzm,article,题解,https://www.luogu.com/article/g17kwzzm,通过,2,唯一,未启用,819460add8a15327,site/data/ingested/g17kwzzm.json,已进入待对拍队列,2026-11-25 07:51:40
+rlz2fzsx,article,题解,https://www.luogu.com/article/rlz2fzsx,通过,2,唯一,未启用,25ecc2ad42d1e045,site/data/ingested/rlz2fzsx.json,已进入待对拍队列,2026-11-25 07:51:43
+d8583wuv,article,题解,https://www.luogu.com/article/d8583wuv,通过,1,唯一,未启用,df22a63ecba72d3a,site/data/ingested/d8583wuv.json,已进入待对拍队列,2026-11-25 07:51:47
+f8ckkhfz,article,题解,https://www.luogu.com/article/f8ckkhfz,通过,1,唯一,未启用,e53086d44718f197,site/data/ingested/f8ckkhfz.json,已进入待对拍队列,2026-11-25 07:51:51
+h4cn628r,article,题解,https://www.luogu.com/article/h4cn628r,通过,1,唯一,未启用,3af8657705957dda,site/data/ingested/h4cn628r.json,已进入待对拍队列,2026-11-25 07:51:54
+v3wxayi3,article,题解,https://www.luogu.com/article/v3wxayi3,通过,2,唯一,未启用,5bdf889bba34d7b7,site/data/ingested/v3wxayi3.json,已进入待对拍队列,2026-11-25 07:51:57
+kfg4ugka,article,题解,https://www.luogu.com/article/kfg4ugka,通过,1,唯一,未启用,513ea0b59c81efe6,site/data/ingested/kfg4ugka.json,已进入待对拍队列,2026-11-25 07:52:01
+05bplzw1,article,题解,https://www.luogu.com/article/05bplzw1,通过,0,唯一,未启用,f152a3ac0a4dd2dd,site/data/ingested/05bplzw1.json,不适用,2026-11-25 07:52:03
+6t0wrb4o,article,题解,https://www.luogu.com/article/6t0wrb4o,通过,1,唯一,未启用,1d70726eafa04cca,site/data/ingested/6t0wrb4o.json,已进入待对拍队列,2026-11-25 07:52:31
+0hps6y5z,article,题解,https://www.luogu.com/article/0hps6y5z,通过,2,唯一,未启用,87495643f99aaee8,site/data/ingested/0hps6y5z.json,已进入待对拍队列,2026-11-25 07:52:34
+hu58r34f,article,题解,https://www.luogu.com/article/hu58r34f,通过,1,唯一,未启用,3ce619278a24f70e,site/data/ingested/hu58r34f.json,已进入待对拍队列,2026-11-25 07:52:38
+rjjud4hi,article,题解,https://www.luogu.com/article/rjjud4hi,通过,3,唯一,未启用,1a4a0443761b3749,site/data/ingested/rjjud4hi.json,已进入待对拍队列,2026-11-25 07:52:41
+3hvn4ibz,article,题解,https://www.luogu.com/article/3hvn4ibz,通过,1,唯一,未启用,ed37894beec9533d,site/data/ingested/3hvn4ibz.json,已进入待对拍队列,2026-11-25 07:52:45
+1ndosdfs,article,题解,https://www.luogu.com/article/1ndosdfs,通过,1,唯一,未启用,8fffe03bf1663166,site/data/ingested/1ndosdfs.json,已进入待对拍队列,2026-11-25 07:52:47
+zcxe384l,article,题解,https://www.luogu.com/article/zcxe384l,通过,2,唯一,未启用,a92dafabbc8dc778,site/data/ingested/zcxe384l.json,已进入待对拍队列,2026-11-25 07:52:50
+tehqdnw3,article,题解,https://www.luogu.com/article/tehqdnw3,通过,1,唯一,未启用,95914bbf65063243,site/data/ingested/tehqdnw3.json,已进入待对拍队列,2026-11-25 07:52:54
+88laurj5,article,题解,https://www.luogu.com/article/88laurj5,通过,1,唯一,未启用,062a6668a0b28a3d,site/data/ingested/88laurj5.json,已进入待对拍队列,2026-11-25 07:52:56
+l9bmtvor,article,题解,https://www.luogu.com/article/l9bmtvor,通过,0,唯一,未启用,2f1ce1c737ba63c1,site/data/ingested/l9bmtvor.json,不适用,2026-11-25 07:52:59
+zcy00qo9,article,题解,https://www.luogu.com/article/zcy00qo9,通过,1,唯一,未启用,2938b5aeda45de85,site/data/ingested/zcy00qo9.json,已进入待对拍队列,2026-11-25 17:58:31
+qle49r7h,article,题解,https://www.luogu.com/article/qle49r7h,通过,1,唯一,未启用,13bcad05ba954978,site/data/ingested/qle49r7h.json,已进入待对拍队列,2026-11-25 17:58:34
+dxk2a7a8,article,题解,https://www.luogu.com/article/dxk2a7a8,通过,1,唯一,未启用,c885f557c2d154b9,site/data/ingested/dxk2a7a8.json,已进入待对拍队列,2026-11-25 17:58:38
+vt4bqm6v,article,题解,https://www.luogu.com/article/vt4bqm6v,通过,1,唯一,未启用,f1385ec1fc0187fe,site/data/ingested/vt4bqm6v.json,已进入待对拍队列,2026-11-25 17:58:41
+aceg4kbr,article,题解,https://www.luogu.com/article/aceg4kbr,通过,2,唯一,未启用,821fe9a462e8e0da,site/data/ingested/aceg4kbr.json,已进入待对拍队列,2026-11-25 17:58:44
+h7y41tog,article,题解,https://www.luogu.com/article/h7y41tog,通过,1,唯一,未启用,c1031190a9169f61,site/data/ingested/h7y41tog.json,已进入待对拍队列,2026-11-25 17:58:47
+2yru0rav,article,题解,https://www.luogu.com/article/2yru0rav,通过,1,唯一,未启用,09827b92fa78726b,site/data/ingested/2yru0rav.json,已进入待对拍队列,2026-11-25 17:58:51
+ipduooli,article,题解,https://www.luogu.com/article/ipduooli,通过,1,唯一,未启用,1c9af3fe1250c300,site/data/ingested/ipduooli.json,已进入待对拍队列,2026-11-25 17:58:54
+59x93a43,article,题解,https://www.luogu.com/article/59x93a43,通过,2,唯一,未启用,213f5d5c48cfcc2a,site/data/ingested/59x93a43.json,已进入待对拍队列,2026-11-25 17:58:58
+arorhglg,article,题解,https://www.luogu.com/article/arorhglg,通过,1,唯一,未启用,9ebb85947dd690cf,site/data/ingested/arorhglg.json,已进入待对拍队列,2026-11-25 17:59:01
+ictzayja,article,题解,https://www.luogu.com/article/ictzayja,通过,1,唯一,未启用,854d4ef13ab8009e,site/data/ingested/ictzayja.json,已进入待对拍队列,2026-11-25 17:59:04
+vckbob2z,article,学术/题解文字,https://www.luogu.com/article/vckbob2z,通过,0,唯一,未启用,219d360321a29843,site/data/ingested/vckbob2z.json,不适用,2026-11-25 17:59:07
+gw5uvykg,article,题解,https://www.luogu.com/article/gw5uvykg,通过,3,唯一,未启用,30d4247eae39f172,site/data/ingested/gw5uvykg.json,已进入待对拍队列,2026-11-25 17:59:11
+ove5v8ck,article,题解,https://www.luogu.com/article/ove5v8ck,通过,2,唯一,未启用,a03ba264c2dea0dd,site/data/ingested/ove5v8ck.json,已进入待对拍队列,2026-11-25 17:59:14
+tneoku44,article,题解,https://www.luogu.com/article/tneoku44,通过,2,唯一,未启用,1ff1473d3d651e41,site/data/ingested/tneoku44.json,已进入待对拍队列,2026-11-25 17:59:18
+uezud59i,article,题解,https://www.luogu.com/article/uezud59i,通过,0,唯一,未启用,1be63b368ed48301,site/data/ingested/uezud59i.json,不适用,2026-11-25 17:59:21
+88t0yv7r,article,题解,https://www.luogu.com/article/88t0yv7r,通过,1,唯一,未启用,385543526dc061d0,site/data/ingested/88t0yv7r.json,已进入待对拍队列,2026-11-25 17:59:24
+03xk59dp,article,题解,https://www.luogu.com/article/03xk59dp,通过,1,唯一,未启用,241c1ae127106079,site/data/ingested/03xk59dp.json,已进入待对拍队列,2026-11-25 17:59:26
+0z8yhoc0,article,题解,https://www.luogu.com/article/0z8yhoc0,通过,1,唯一,未启用,3f738e8893accc63,site/data/ingested/0z8yhoc0.json,已进入待对拍队列,2026-11-25 17:59:29
+a8f6uiq9,article,题解,https://www.luogu.com/article/a8f6uiq9,通过,1,唯一,未启用,b078a3fc3d4e635b,site/data/ingested/a8f6uiq9.json,已进入待对拍队列,2026-11-25 17:59:32
+dk5mkxij,article,题解,https://www.luogu.com/article/dk5mkxij,通过,1,唯一,未启用,6bd7da78b84d880c,site/data/ingested/dk5mkxij.json,已进入待对拍队列,2026-11-25 17:59:52
+4fj37pww,article,题解,https://www.luogu.com/article/4fj37pww,通过,1,唯一,未启用,e2b3fa76182458bf,site/data/ingested/4fj37pww.json,已进入待对拍队列,2026-11-25 17:59:56
+apqvl7bn,article,题解,https://www.luogu.com/article/apqvl7bn,通过,1,唯一,未启用,d93e223bc617ed49,site/data/ingested/apqvl7bn.json,已进入待对拍队列,2026-11-25 17:59:58
+ju6tr560,article,题解,https://www.luogu.com/article/ju6tr560,通过,1,唯一,未启用,cd33e862891fe9c4,site/data/ingested/ju6tr560.json,已进入待对拍队列,2026-11-25 18:00:01
+beuv9jew,article,题解,https://www.luogu.com/article/beuv9jew,通过,1,唯一,未启用,1402477cf77f737d,site/data/ingested/beuv9jew.json,已进入待对拍队列,2026-11-25 18:00:05
+nobyk23w,article,题解,https://www.luogu.com/article/nobyk23w,通过,2,唯一,未启用,35bab9e872db9dce,site/data/ingested/nobyk23w.json,已进入待对拍队列,2026-11-25 18:00:09
+2edysvbn,article,题解,https://www.luogu.com/article/2edysvbn,通过,1,唯一,未启用,5153009c3adc69e2,site/data/ingested/2edysvbn.json,已进入待对拍队列,2026-11-25 18:00:12
+3aph5o1d,article,学术/题解文字,https://www.luogu.com/article/3aph5o1d,通过,0,唯一,未启用,13f668c32be3b1d6,site/data/ingested/3aph5o1d.json,不适用,2026-11-25 18:00:15
+iv10492z,article,题解,https://www.luogu.com/article/iv10492z,通过,1,唯一,未启用,65cb836e0c530622,site/data/ingested/iv10492z.json,已进入待对拍队列,2026-11-25 18:00:18
+utz61eus,article,题解,https://www.luogu.com/article/utz61eus,通过,1,唯一,未启用,bfae5d89b444aaec,site/data/ingested/utz61eus.json,已进入待对拍队列,2026-11-25 18:00:20
+P1005,problem,未知,https://www.luogu.com/problem/P1005,待复核,0,唯一,未启用,784de48b5fe0875d,（SPA 骨架 / 不可判定，未存档）,不适用,2026-11-26 02:13:14
+P1006,problem,未知,https://www.luogu.com/problem/P1006,待复核,0,唯一,未启用,b0ecc22b00d8eed1,（SPA 骨架 / 不可判定，未存档）,不适用,2026-11-26 02:13:18
+P1007,problem,未知,https://www.luogu.com/problem/P1007,待复核,0,唯一,未启用,9d0bdc2711c59225,（SPA 骨架 / 不可判定，未存档）,不适用,2026-11-26 02:13:21
+nxvqnwg8,article,题解,https://www.luogu.com/article/nxvqnwg8,通过,2,唯一,未启用,aac4f0664286af75,site/data/ingested/nxvqnwg8.json,已进入待对拍队列,2026-11-26 02:13:24
+xmumv7ok,article,题解,https://www.luogu.com/article/xmumv7ok,通过,1,唯一,未启用,bcb5480858451d35,site/data/ingested/xmumv7ok.json,已进入待对拍队列,2026-11-26 02:13:27
+biep97vd,article,学术/题解文字,https://www.luogu.com/article/biep97vd,通过,0,唯一,未启用,81e5d22d0d2cc6fa,site/data/ingested/biep97vd.json,不适用,2026-11-26 02:13:29
+lgmnaw1h,article,题解,https://www.luogu.com/article/lgmnaw1h,通过,1,唯一,未启用,5ed1e29cca8c7d4c,site/data/ingested/lgmnaw1h.json,已进入待对拍队列,2026-11-26 02:13:33
+ehkpairy,article,题解,https://www.luogu.com/article/ehkpairy,通过,1,唯一,未启用,d3d84a50fde67beb,site/data/ingested/ehkpairy.json,已进入待对拍队列,2026-11-26 02:13:36
+j4zpxmp6,article,学术/题解文字,https://www.luogu.com/article/j4zpxmp6,通过,0,唯一,未启用,08f6bda62f9591fe,site/data/ingested/j4zpxmp6.json,不适用,2026-11-26 02:13:39
+jm3biw0r,article,题解,https://www.luogu.com/article/jm3biw0r,通过,1,唯一,未启用,f5041186db52e281,site/data/ingested/jm3biw0r.json,已进入待对拍队列,2026-11-26 02:13:42
+wiofo14v,article,题解,https://www.luogu.com/article/wiofo14v,通过,1,唯一,未启用,b765f2d62edd67f7,site/data/ingested/wiofo14v.json,已进入待对拍队列,2026-11-26 02:13:45
+z3dolqp8,article,题解,https://www.luogu.com/article/z3dolqp8,通过,1,唯一,未启用,7370d33fa6409a02,site/data/ingested/z3dolqp8.json,已进入待对拍队列,2026-11-26 02:13:48
+dmza5ifn,article,题解,https://www.luogu.com/article/dmza5ifn,通过,1,唯一,未启用,010b9e93631cd25e,site/data/ingested/dmza5ifn.json,已进入待对拍队列,2026-11-26 02:13:52
+h8ic4o0m,article,题解,https://www.luogu.com/article/h8ic4o0m,通过,1,唯一,未启用,06212b2ff557edb6,site/data/ingested/h8ic4o0m.json,已进入待对拍队列,2026-11-26 02:13:54
+v5aspqez,article,题解,https://www.luogu.com/article/v5aspqez,通过,1,唯一,未启用,a2ff3444aa16632f,site/data/ingested/v5aspqez.json,已进入待对拍队列,2026-11-26 02:13:57
+xgwn9tfg,article,题解,https://www.luogu.com/article/xgwn9tfg,通过,1,唯一,未启用,d82dae4e7abde6b9,site/data/ingested/xgwn9tfg.json,已进入待对拍队列,2026-11-26 02:14:01
+vgwp3k30,article,题解,https://www.luogu.com/article/vgwp3k30,通过,1,唯一,未启用,503edb3db7680073,site/data/ingested/vgwp3k30.json,已进入待对拍队列,2026-11-26 02:14:03
+b7py0ojt,article,题解,https://www.luogu.com/article/b7py0ojt,通过,1,唯一,未启用,e217d6a40a9c595b,site/data/ingested/b7py0ojt.json,已进入待对拍队列,2026-11-26 02:14:07
+bv44vwt6,article,题解,https://www.luogu.com/article/bv44vwt6,通过,1,唯一,未启用,3c388adafb6d81bb,site/data/ingested/bv44vwt6.json,已进入待对拍队列,2026-11-26 02:14:10
+0dhpwlt6,article,学术/题解文字,https://www.luogu.com/article/0dhpwlt6,通过,0,唯一,未启用,cfa900327c366ff7,site/data/ingested/0dhpwlt6.json,不适用,2026-11-26 02:14:13
+7p4p6gdm,article,题解,https://www.luogu.com/article/7p4p6gdm,通过,1,唯一,未启用,cbc7907588354470,site/data/ingested/7p4p6gdm.json,已进入待对拍队列,2026-11-26 02:14:34
+79f7f3bn,article,题解,https://www.luogu.com/article/79f7f3bn,通过,1,唯一,未启用,625a0abc4bc908ba,site/data/ingested/79f7f3bn.json,已进入待对拍队列,2026-11-26 02:14:37
+smtoxvvs,article,题解,https://www.luogu.com/article/smtoxvvs,通过,1,唯一,未启用,55b0f8175e92875e,site/data/ingested/smtoxvvs.json,已进入待对拍队列,2026-11-26 02:14:40
+l6u32sp7,article,题解,https://www.luogu.com/article/l6u32sp7,通过,1,唯一,未启用,01d06b19c0770bcd,site/data/ingested/l6u32sp7.json,已进入待对拍队列,2026-11-26 02:14:43
+up402yw6,article,题解,https://www.luogu.com/article/up402yw6,通过,8,唯一,未启用,0080b55763b4728d,site/data/ingested/up402yw6.json,已进入待对拍队列,2026-11-26 02:14:47
+g8gclrnk,article,题解,https://www.luogu.com/article/g8gclrnk,通过,1,唯一,未启用,81ba5d7e9b701922,site/data/ingested/g8gclrnk.json,已进入待对拍队列,2026-11-26 02:14:50
+qajlal91,article,题解,https://www.luogu.com/article/qajlal91,通过,1,唯一,未启用,1b90c8caf4ed0b88,site/data/ingested/qajlal91.json,已进入待对拍队列,2026-11-26 02:14:53
+nzmytiez,article,题解,https://www.luogu.com/article/nzmytiez,通过,1,唯一,未启用,3431d27b8d21675a,site/data/ingested/nzmytiez.json,已进入待对拍队列,2026-11-26 02:14:57
+P1008,problem,未知,https://www.luogu.com/problem/P1008,待复核,0,唯一,未启用,90343562532ea110,（SPA 骨架 / 不可判定，未存档）,不适用,2026-11-26 02:15:00
+P1009,problem,未知,https://www.luogu.com/problem/P1009,待复核,0,唯一,未启用,6e0f100428241fdf,（SPA 骨架 / 不可判定，未存档）,不适用,2026-11-26 02:15:03
+P1010,problem,未知,https://www.luogu.com/problem/P1010,待复核,0,唯一,未启用,3802af9adde723c5,（SPA 骨架 / 不可判定，未存档）,不适用,2026-11-26 14:16:44
+P1011,problem,未知,https://www.luogu.com/problem/P1011,待复核,0,唯一,未启用,7b892a96e244fe24,（SPA 骨架 / 不可判定，未存档）,不适用,2026-11-26 14:16:47
+P1012,problem,未知,https://www.luogu.com/problem/P1012,待复核,0,唯一,未启用,b5ed8aa69ac5e8d8,（SPA 骨架 / 不可判定，未存档）,不适用,2026-11-26 14:16:50
+P1013,problem,未知,https://www.luogu.com/problem/P1013,待复核,0,唯一,未启用,35055219c800b9e5,（SPA 骨架 / 不可判定，未存档）,不适用,2026-11-26 14:16:53
+P1014,problem,未知,https://www.luogu.com/problem/P1014,待复核,0,唯一,未启用,7fe4d103bb1ec245,（SPA 骨架 / 不可判定，未存档）,不适用,2026-11-26 14:16:56
+P1015,problem,未知,https://www.luogu.com/problem/P1015,待复核,0,唯一,未启用,48e76d538868e575,（SPA 骨架 / 不可判定，未存档）,不适用,2026-11-26 14:17:00
+P1016,problem,未知,https://www.luogu.com/problem/P1016,待复核,0,唯一,未启用,73ca7bf55d99d037,（SPA 骨架 / 不可判定，未存档）,不适用,2026-11-26 14:17:02
+P1017,problem,未知,https://www.luogu.com/problem/P1017,待复核,0,唯一,未启用,a50ae2c98bb7f81e,（SPA 骨架 / 不可判定，未存档）,不适用,2026-11-26 14:17:06
+P1018,problem,未知,https://www.luogu.com/problem/P1018,待复核,0,唯一,未启用,2542f94f68166672,（SPA 骨架 / 不可判定，未存档）,不适用,2026-11-26 14:17:09
+P1019,problem,未知,https://www.luogu.com/problem/P1019,待复核,0,唯一,未启用,2ee6fc5047838451,（SPA 骨架 / 不可判定，未存档）,不适用,2026-11-26 14:17:11
+P1020,problem,未知,https://www.luogu.com/problem/P1020,待复核,0,唯一,未启用,808da96649fe4f2a,（SPA 骨架 / 不可判定，未存档）,不适用,2026-11-26 14:17:14
+P1021,problem,未知,https://www.luogu.com/problem/P1021,待复核,0,唯一,未启用,7d452e8e01fd08a6,（SPA 骨架 / 不可判定，未存档）,不适用,2026-11-26 14:17:18
+AUDIT-2026-11-26,audit,清洗/改判/清理,tools/verify_infra.py,通过,,,未启用,,02_文章编号索引/基础设施审查与验证报告.md,85篇csrf已移除 / 5份HTTP200的503错误页已删 / 6篇元数据改判(含5篇多语言题解) / 判定与代码块回填,2026-11-26

@@ -1,0 +1,109 @@
+{
+ "说明": "取不到官方数据，正确性以自写独立正确解 + 题面内输入对拍为准。",
+ "状态机": "投稿 → 与原 std 多轮对跑 → 去除 WA / 去除不优 → 明显更优添入可选项 → 人工审核无错才迁入 std",
+ "纪律": [
+  "CPU 时间取 rusage(ru_utime+ru_stime) 中位数，不用墙钟，减小评测机波动",
+  "多轮方向一致才认「明显更优/不优」；0.80~1.25 波动带判等价不收",
+  "题面外输入一律作废",
+  "脚本绝不自动迁入，候选一律待人工审核"
+ ],
+ "生成时间": "2026-11-28T10:59:59+00:00",
+ "统计": {
+  "工单": 4,
+  "待人工审核": 0,
+  "去除": 2,
+  "不收": 0,
+  "不做": 1,
+  "已迁入": 1
+ },
+ "条目": [
+  {
+   "id": "t-001",
+   "pid": "P1421",
+   "file": "P1421_double.cpp",
+   "sha256_前16": "98f01444ea816016",
+   "note": "第7批甲类复现：double 反复减 1.9",
+   "verdict": "WA",
+   "status": "去除",
+   "reason": "题面内确定性 WA",
+   "median_ratio_cpu": null,
+   "median_ratio_rss": null,
+   "证据等级": "contentOnly 正文（队列取回）",
+   "题面闸门": {
+    "证据文件存在": true,
+    "原文sha256可核对": true,
+    "证据等级": "contentOnly 正文（队列取回）",
+    "范围引用逐字命中": true,
+    "题面样例实测全过": true,
+    "样例数": 1,
+    "用例全部in_range": true,
+    "用例数": 80,
+    "朴素算法源码在位": true
+   },
+   "first_bad": {
+    "input": "7 6\n",
+    "std": "4\n",
+    "cand": "3\n"
+   },
+   "rounds": [],
+   "checked_at": "2026-11-28T10:59:55+00:00"
+  },
+  {
+   "id": "t-002",
+   "pid": "P1002",
+   "file": "P1002_start_overwrite.cpp",
+   "sha256_前16": "3fc0c9f63ed1ebcc",
+   "note": "起点赋值在 DP 之后",
+   "verdict": "WA",
+   "status": "去除",
+   "reason": "题面内确定性 WA",
+   "median_ratio_cpu": null,
+   "median_ratio_rss": null,
+   "证据等级": "contentOnly 正文（队列取回）",
+   "题面闸门": {
+    "证据文件存在": true,
+    "原文sha256可核对": true,
+    "证据等级": "contentOnly 正文（队列取回）",
+    "范围引用逐字命中": true,
+    "题面样例实测全过": true,
+    "样例数": 1,
+    "用例全部in_range": true,
+    "用例数": 40,
+    "朴素算法源码在位": true
+   },
+   "first_bad": {
+    "input": "6 6 3 3\n",
+    "std": "6\n",
+    "cand": "0\n"
+   },
+   "rounds": [],
+   "checked_at": "2026-11-28T10:59:59+00:00"
+  },
+  {
+   "id": "t-003",
+   "pid": "P1001",
+   "file": "P1001_scanf.cpp",
+   "sha256_前16": "669b6a9e930afb00",
+   "note": "scanf/printf 版，CPU 中位数约 0.66× 原 std；已作为新 std",
+   "verdict": "已迁入（工单归档）",
+   "status": "已迁入",
+   "reason": "已迁入 std/P1001.cpp（2026-11-28，contentOnly 正文级证据）",
+   "_archived": true,
+   "证据等级": "",
+   "题面闸门": {},
+   "checked_at": "2026-11-28T10:59:59+00:00"
+  },
+  {
+   "id": "t-004",
+   "pid": "BENCH",
+   "file": "BENCH_fast.cpp",
+   "sha256_前16": "8da3e4fb70e7589a",
+   "note": "流程演示夹具：明显更优（非题库真题）",
+   "verdict": "题面闸门未过",
+   "status": "不做",
+   "reason": "题库未登记（可能是验证夹具）",
+   "证据等级": "无",
+   "checked_at": "2026-11-28T10:59:59+00:00"
+  }
+ ]
+}
